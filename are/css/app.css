@@ -307,7 +307,7 @@ main {
 }
 .tabs::-webkit-scrollbar { display: none; }
 .tab {
-  flex: 0 0 auto;
+  flex: 1 0 auto;
   position: relative;
   min-height: var(--hit-min);
   padding: 0 var(--space-3);
@@ -501,3 +501,9 @@ details.box > .inner > * + * { margin-top: var(--space-3); }
 }
 .tag { white-space: nowrap; }
 .fc-meta { flex-wrap: wrap; align-items: center; }
+
+/* Narrow phones: keep all five tabs on one row. */
+@media (max-width: 430px) {
+  .tabs { gap: 0; }
+  .tab { padding: 0 var(--space-1); }
+}

@@ -21,7 +21,8 @@ export function createCube(opts) {
   function norm(v) { const n = Math.hypot(v[0], v[1], v[2]); return v.map((x) => x / n); }
 
   function paint() {
-    cube.style.transform = 'translateZ(calc(var(--s) / -2)) ' + M.toMatrix3d(R);
+    // A fixed three-quarter view, so the cube reads as a cube and not a flat card.
+    cube.style.transform = 'translateZ(calc(var(--s) / -2)) rotateX(-14deg) rotateY(-24deg) ' + M.toMatrix3d(R);
     // A little shading by face angle gives the cube depth.
     M.NORMALS.forEach((n, i) => {
       const w = M.apply(R, n);

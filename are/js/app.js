@@ -18,7 +18,7 @@ const DIVISIONS = [
 ];
 const BY_ID = Object.fromEntries(DIVISIONS.map((d, i) => [d.id, Object.assign({ index: i }, d)]));
 const TABS = [
-  { id: 'cards', label: 'Flashcards' },
+  { id: 'cards', label: 'Cards' },
   { id: 'practice', label: 'Practice' },
   { id: 'progress', label: 'Progress' },
   { id: 'weak', label: 'Weak topics' },
