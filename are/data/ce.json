@@ -1,0 +1,972 @@
+{
+  "division": "ce",
+  "name": "Construction & Evaluation",
+  "placeholder": false,
+  "topics": [
+    {
+      "id": "b101-basics",
+      "name": "B101 Basics"
+    },
+    {
+      "id": "b101-cost",
+      "name": "B101 Cost"
+    },
+    {
+      "id": "b101-termination",
+      "name": "B101 Termination"
+    },
+    {
+      "id": "b101-copyright",
+      "name": "B101 Copyright"
+    },
+    {
+      "id": "b101-owner-s-duties",
+      "name": "B101 Owner's Duties"
+    },
+    {
+      "id": "dispute-resolution",
+      "name": "Dispute Resolution"
+    },
+    {
+      "id": "b101-claims",
+      "name": "B101 Claims"
+    },
+    {
+      "id": "standard-of-care",
+      "name": "Standard of Care"
+    },
+    {
+      "id": "risk-insurance",
+      "name": "Risk & Insurance"
+    },
+    {
+      "id": "risk",
+      "name": "Risk"
+    },
+    {
+      "id": "a201-ca",
+      "name": "A201 / CA"
+    },
+    {
+      "id": "delivery-methods",
+      "name": "Delivery Methods"
+    },
+    {
+      "id": "ncarb-rules",
+      "name": "NCARB Rules"
+    },
+    {
+      "id": "scope-creep",
+      "name": "Scope Creep"
+    },
+    {
+      "id": "aia-contracts",
+      "name": "AIA Contracts"
+    },
+    {
+      "id": "ca-change-instruments",
+      "name": "CA: Change Instruments"
+    },
+    {
+      "id": "ca-pay-applications",
+      "name": "CA: Pay Applications"
+    },
+    {
+      "id": "ca-substantial-completion",
+      "name": "CA: Substantial Completion"
+    },
+    {
+      "id": "ca-closeout",
+      "name": "CA: Closeout"
+    },
+    {
+      "id": "ca-roles",
+      "name": "CA: Roles"
+    },
+    {
+      "id": "ca-submittals",
+      "name": "CA: Submittals"
+    },
+    {
+      "id": "ca-surety-bonds",
+      "name": "CA: Surety Bonds"
+    },
+    {
+      "id": "ca-liens",
+      "name": "CA: Liens"
+    },
+    {
+      "id": "ca-contracts",
+      "name": "CA: Contracts"
+    },
+    {
+      "id": "ce-commissioning",
+      "name": "CE: Commissioning"
+    },
+    {
+      "id": "ce-poe",
+      "name": "CE: POE"
+    },
+    {
+      "id": "ce-exam-strategy",
+      "name": "CE: Exam Strategy"
+    },
+    {
+      "id": "ca-schedule",
+      "name": "CA: Schedule"
+    },
+    {
+      "id": "ca-rfis",
+      "name": "CA: RFIs"
+    },
+    {
+      "id": "delivery-design-assist",
+      "name": "Delivery: Design-Assist"
+    },
+    {
+      "id": "risk-standard-of-care",
+      "name": "Risk: Standard of Care"
+    },
+    {
+      "id": "risk-management",
+      "name": "Risk Management"
+    },
+    {
+      "id": "agency",
+      "name": "Agency"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c001",
+      "topic": "b101-basics",
+      "front": "What are the five phases of B101 basic services?",
+      "back": "Schematic Design, Design Development, Construction Documents, Bidding/Negotiation, Construction Administration.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c003",
+      "topic": "b101-cost",
+      "front": "If the lowest bid exceeds the owner's budget, what must the architect do?",
+      "back": "Redesign at no additional cost to the owner (and revise consultant drawings too if in scope).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c004",
+      "topic": "b101-termination",
+      "front": "How long does the owner have to terminate the architect for convenience?",
+      "back": "Any time — no waiting period required. Owner pays work-to-date plus overhead and profit.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c005",
+      "topic": "b101-copyright",
+      "front": "What happens to drawing access if the owner terminates the architect for cause?",
+      "back": "Owner retains access (limited license continues). If the architect terminates for cause, the owner loses access.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c006",
+      "topic": "b101-owner-s-duties",
+      "front": "What are the owner's primary responsibilities under B101?",
+      "back": "Provide geotechnical reports, surveys, legal descriptions, building permits (owner pays; contractor pays construction permits), and information about pre-existing hazardous conditions.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c007",
+      "topic": "dispute-resolution",
+      "front": "What is the mandatory first step in AIA dispute resolution?",
+      "back": "The architect first acts as the Initial Decision Maker (IDM), rendering an initial decision on the claim. If that does not resolve it, mediation (non-binding, private) is the mandatory step before arbitration or litigation can proceed.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c008",
+      "topic": "b101-claims",
+      "front": "How long is the claims period under B101?",
+      "back": "10 years from substantial completion — also known as the Statute of Repose (may vary by state).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c009",
+      "topic": "standard-of-care",
+      "front": "Define standard of care.",
+      "back": "Skill, care, and diligence consistent with other architects in the same locality practicing on similar projects at the same time. Not a guarantee of outcomes.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c011",
+      "topic": "risk-insurance",
+      "front": "Name the five insurance types required by B101.",
+      "back": "(1) General Liability, (2) Professional Liability (E&O), (3) Automobile Liability, (4) Workers' Compensation, (5) Employer's Liability.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c012",
+      "topic": "risk-insurance",
+      "front": "What is the Spearin Doctrine?",
+      "back": "The contractor has the right to expect accurate and proper plans. The owner — not the contractor — is liable for errors in the drawings.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c013",
+      "topic": "risk-insurance",
+      "front": "What is privity and why does it matter in disputes?",
+      "back": "A legal relationship arising from a contract. In DBB, the contractor has no privity with the architect, so the contractor generally cannot sue the architect directly for economic damages. The same logic applies to the architect's subconsultants: the owner has no privity with, say, the mechanical engineer hired by the architect, so the owner would have to sue the architect — not the sub-consultant directly.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c014",
+      "topic": "risk-insurance",
+      "front": "What does waiver of subrogation mean?",
+      "back": "After paying a claim, insurers waive the right to sue other project parties to recover the payment. Required by A201 for all parties.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c015",
+      "topic": "risk",
+      "front": "What four elements must a plaintiff prove to establish architectural negligence?",
+      "back": "(1) The architect owed a duty, (2) the duty was breached, (3) the breach caused an event, (4) damage occurred.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c018",
+      "topic": "risk",
+      "front": "Which project type carries the highest litigation risk for architects?",
+      "back": "Condominiums and residential projects.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c019",
+      "topic": "risk",
+      "front": "Name the four methods of managing risk.",
+      "back": "Avoid, Assume, Transfer, Control.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c020",
+      "topic": "a201-ca",
+      "front": "What does A201 say about the architect's role during construction?",
+      "back": "The architect is the contract administrator — not the supervisor of construction. The architect does not control the contractor's means and methods.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c021",
+      "topic": "delivery-methods",
+      "front": "What is the difference between DBB and CM as Constructor?",
+      "back": "In DBB, a GC bids after design is complete. In CMc, the CM is brought on early and assumes construction risk at a GMP established by end of schematic design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c022",
+      "topic": "delivery-methods",
+      "front": "Which delivery method uses AIA A195?",
+      "back": "Integrated Project Delivery (IPD).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c024",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.2 of the NCARB Model Rules of Conduct?",
+      "back": "An architect may never accept compensation from material or equipment suppliers for specifying or endorsing their products. No waiver is possible — this rule is absolute.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c025",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 5.1?",
+      "back": "An architect shall sign and seal only technical submissions prepared under the architect's responsible control. Sealing drawings you didn't control is plan-stamping — one of the most frequently disciplined violations.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c026",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.4?",
+      "back": "When the architect serves as an independent interpreter of contract documents, they must render decisions impartially — even though they are paid by the owner.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c027",
+      "topic": "scope-creep",
+      "front": "What does scope creep mean and how should it be managed?",
+      "back": "Incremental additions to program or scope during design. Manage by documenting every change, getting written owner consent, and tying each change to fee and schedule implications.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c028",
+      "topic": "aia-contracts",
+      "front": "What are consequential damages and how does AIA treat them?",
+      "back": "Consequential damages are indirect losses like lost rent, lost business, or loan penalties from delays. AIA contracts mutually waive them (since 1997). Direct damages (cost of fixing work) are limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c029",
+      "topic": "aia-contracts",
+      "front": "What is the difference between contract documents and instruments of service?",
+      "back": "Contract documents legally bind parties to build (drawings, specs, addenda, change orders). Instruments of service is a larger category — everything the architect creates, including sketches, field notes, abandoned designs. RFIs are NOT contract documents.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c069",
+      "topic": "ca-change-instruments",
+      "front": "What is the difference between an ASI and a Change Order?",
+      "back": "An ASI (G710) is a minor change that does not alter cost or schedule — only the architect signs. A Change Order (G701) alters scope, cost, or schedule and requires signatures from owner, architect, and contractor.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c070",
+      "topic": "ca-change-instruments",
+      "front": "What is a Construction Change Directive (CCD) and when is it used?",
+      "back": "A change that affects cost or schedule but where owner and contractor cannot yet agree on the cost. The architect and owner sign it; the contractor proceeds. Keeps the project moving while cost is resolved. It does NOT require the contractor's signature.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c071",
+      "topic": "ca-change-instruments",
+      "front": "What is the difference between an Addendum and a Change Order?",
+      "back": "An Addendum is issued after bidding begins but BEFORE the contract is signed — the cost is baked into bids, so no CO is needed. A Change Order modifies the contract after it is signed.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c072",
+      "topic": "ca-pay-applications",
+      "front": "What is retainage and what are the typical amounts?",
+      "back": "Money owed to the GC but held back to compel completion. Typically 10% of work-in-place and 5% of stored materials. At substantial completion most retainage is released — but an amount equal to double the cost of the outstanding punch list items is held back until final completion.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c073",
+      "topic": "ca-pay-applications",
+      "front": "What does G702 cover and who signs it?",
+      "back": "The Application and Certificate for Payment. The contractor submits it; the architect certifies it; the owner pays. G703 (Continuation Sheet) is the schedule of values breakdown.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c074",
+      "topic": "ca-substantial-completion",
+      "front": "What triggers the contractor's one-year warranty period?",
+      "back": "Substantial completion, certified by the architect via G704.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c075",
+      "topic": "ca-closeout",
+      "front": "Who prepares the punch list?",
+      "back": "The contractor prepares the list of incomplete or non-conforming work items that must be resolved before final completion.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c076",
+      "topic": "ca-roles",
+      "front": "Who is responsible for site safety during construction?",
+      "back": "The contractor. The architect does not control the contractor's means and methods or site safety. The architect must document nonconforming work that creates a life safety risk.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c077",
+      "topic": "ca-submittals",
+      "front": "What is the architect's role when reviewing shop drawings?",
+      "back": "Review for design intent only — not for accuracy. The contractor bears full responsibility for building per the contract documents.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c078",
+      "topic": "ca-surety-bonds",
+      "front": "What are the three types of surety bonds?",
+      "back": "Bid bond (guarantees bidder enters contract if selected), Performance bond (surety completes project if contractor defaults), Payment bond (protects subs from GC nonpayment). All purchased by the contractor.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c079",
+      "topic": "ca-liens",
+      "front": "What is a mechanics lien?",
+      "back": "A legal claim filed by a subcontractor (or architect) against the owner's property for unpaid fees. Can force a sale of the property through court.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c080",
+      "topic": "ca-closeout",
+      "front": "What is the preferred term for 'as-built drawings' and who prepares them?",
+      "back": "'As-constructed record drawings,' prepared by the contractor and called out in Division 01 of the specifications. The architect may provide 'as-designed record drawings' as a supplemental service.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c081",
+      "topic": "ca-contracts",
+      "front": "What is liquidated damages?",
+      "back": "A per-day delay penalty agreed upon in advance by all parties in the contract.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c082",
+      "topic": "ce-commissioning",
+      "front": "What does a commissioning agent (CxA) do, and who do they work for?",
+      "back": "The CxA verifies that building systems are installed and operate as intended. They are a third party — independent of both the design team and contractor — hired by the owner. They are involved from pre-design through one year post-occupancy.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c083",
+      "topic": "ce-commissioning",
+      "front": "What is the OPR and what does it contain?",
+      "back": "Owner's Project Requirements — states what the building must do. Covers functional uses, environmental goals, energy targets, and occupancy requirements. Written first, before design begins. Updated throughout the project.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c084",
+      "topic": "ce-commissioning",
+      "front": "What is the BOD and how does it relate to the OPR?",
+      "back": "Basis of Design — explains how the design achieves the OPR. More technical: documents system selection, integration, and sequence of operations. OPR says 'what'; BOD says 'how'.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c085",
+      "topic": "ce-commissioning",
+      "front": "What are the three stages of commissioning?",
+      "back": "(1) Determine requirements — OPR + BOD established; (2) Plan the process — commissioning plan written (scope, systems, schedule, test procedures); (3) Functional testing — systems started up and tested against design criteria, owner's staff trained, commissioning report issued.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c086",
+      "topic": "ce-commissioning",
+      "front": "LEED requires commissioning as a prerequisite — true or false?",
+      "back": "True. Fundamental Commissioning is a prerequisite for LEED certification across all rating systems. Enhanced Commissioning is available as an additional credit.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c087",
+      "topic": "ce-poe",
+      "front": "What is a post-occupancy evaluation (POE) and is it a basic service?",
+      "back": "A review of a completed building — typically 3–6 months after occupancy — to confirm it delivers on the original program. It is an additional service, not basic. It is added via AIA G802 (Amendment to the Professional Services Agreement).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c088",
+      "topic": "ce-poe",
+      "front": "Why use G802 to add a POE rather than a verbal agreement?",
+      "back": "The statute of limitations begins at substantial completion. Adding the POE via G802 documents it as a separate contracted service, preventing the architect from inadvertently resetting the liability clock.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c089",
+      "topic": "ce-exam-strategy",
+      "front": "What is the approximate content split for CE?",
+      "back": "~70% professional practice (CA procedures, contracts, delivery methods, risk) + ~30% technical (commissioning, building systems, specifications). The professional practice portion overlaps directly with PcM and PjM — study it once, test on it three times.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c090",
+      "topic": "ca-schedule",
+      "front": "What is weather day responsibility during construction?",
+      "back": "Past data establishes expected weather days. The architect decides if additional days are warranted. If the owner or architect causes a delay, the schedule is extended by change order. If the GC causes a delay, they earn no extra time — the owner can require extra labor at GC's cost.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c091",
+      "topic": "ca-rfis",
+      "front": "What are RFIs and what form are they issued on?",
+      "back": "Requests for Information (G716) — the contractor's mechanism for asking the architect to clarify anything that cannot be built as drawn. If the response changes cost or schedule, a change order follows.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c109",
+      "topic": "ca-submittals",
+      "front": "What are the three common types of submittals?",
+      "back": "Shop drawings (contractor/fabricator/supplier drawings showing how an element is fabricated and installed), product data (manufacturer's standard literature showing a product meets the spec), and samples (physical examples of material, finish, or assembly).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c110",
+      "topic": "ca-submittals",
+      "front": "Who is responsible for the accuracy of a submittal, and what does the architect review for?",
+      "back": "The contractor is responsible for accuracy. The architect reviews only for conformance with the design intent - not for dimensions, quantities, or means and methods. The review does not relieve the contractor of the obligation to build per the contract documents.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c111",
+      "topic": "ca-submittals",
+      "front": "Why do submittal review stamps say 'no exceptions taken' rather than 'approved'?",
+      "back": "Because 'approved' could imply the architect verified accuracy and assumed responsibility. The architect reviews for design intent only, so the stamp reads 'reviewed' or 'no exceptions taken' to keep the contractor's responsibility for accuracy clear. Submittals are not contract documents.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c112",
+      "topic": "ca-submittals",
+      "front": "What is the difference between an action submittal and an informational submittal?",
+      "back": "Action submittals (shop drawings, product data, samples) require the architect's responsive action before the work can proceed. Informational submittals (test reports, certificates, manufacturers' instructions, qualifications data) are submitted for the record and do not require a returned action.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c113",
+      "topic": "ca-submittals",
+      "front": "How does a submittal differ from a substitution?",
+      "back": "A submittal proposes the specific product the contractor intends to furnish for what was specified. A substitution proposes a different product and follows the separate substitution procedures in Division 01 (Section 01 25 13). Confusing the two is a common process error.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c114",
+      "topic": "delivery-design-assist",
+      "front": "What is design-assist and how does it differ from design-build?",
+      "back": "Design-assist is a transitional form, not a full delivery method. Specialty subcontractors (curtain wall, structural steel, complex MEP) join during the design/CD phase and advise on fabrication, improving constructability. Unlike design-build, the architect keeps the design relationship with the owner - the subcontractor advises rather than owns the design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c115",
+      "topic": "risk-standard-of-care",
+      "front": "Do building codes set a minimum or a maximum, and what is the 'safe harbor'?",
+      "back": "Codes set a minimum (a floor) for health and safety. Meeting code gives a 'safe harbor' defense, but the standard of care can still require exceeding code minimums when use, location, or shared professional knowledge makes a code-minimum design foreseeably inadequate. The architect resolves the cost-vs-care tension through documentation and clear contract language.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q028",
+      "topic": "ca-change-instruments",
+      "q": "What is the key difference between an ASI (G710) and a Change Order (G701)?",
+      "opts": [
+        "An ASI changes cost; a CO does not",
+        "An ASI is a minor change with no cost/schedule impact, signed only by the architect; a CO alters scope/cost/schedule and needs owner, architect, and contractor signatures",
+        "An ASI is issued before bidding; a CO after",
+        "They are interchangeable"
+      ],
+      "correct": 1,
+      "exp": "ASI = minor, no cost/time change, architect-only signature. CO = alters scope, cost, or schedule and requires all three signatures (owner, architect, contractor)."
+    },
+    {
+      "id": "q029",
+      "topic": "ca-change-instruments",
+      "q": "A Construction Change Directive (CCD) is used when:",
+      "opts": [
+        "The change has no cost or schedule impact",
+        "Owner and contractor cannot yet agree on the cost, but work must proceed",
+        "The contract has not yet been signed",
+        "Only the contractor wants a change"
+      ],
+      "correct": 1,
+      "exp": "When cost/schedule are affected but not yet agreed. The owner and architect sign the CCD and the contractor proceeds, keeping the project moving while the price is resolved. It does NOT require the contractor's signature."
+    },
+    {
+      "id": "q030",
+      "topic": "ca-change-instruments",
+      "q": "A change the architect makes to the drawings after bidding begins but BEFORE the contract is signed is called a(n):",
+      "opts": [
+        "Change order",
+        "Addendum",
+        "Construction change directive",
+        "Allowance"
+      ],
+      "correct": 1,
+      "exp": "Addendum. Because it is issued before the contract is signed, its cost is folded into the bids — no change order is needed. A change order modifies the contract only after it is signed."
+    },
+    {
+      "id": "q031",
+      "topic": "ca-pay-applications",
+      "q": "Typical retainage amounts withheld from the contractor's payments are:",
+      "opts": [
+        "5% of all work",
+        "10% of work-in-place and 5% of stored materials",
+        "25% until final completion",
+        "A flat $10,000"
+      ],
+      "correct": 1,
+      "exp": "~10% of work-in-place and ~5% of stored materials. At substantial completion most retainage is released, but an amount equal to roughly double the cost of the outstanding punch-list items is held back until final completion."
+    },
+    {
+      "id": "q032",
+      "topic": "ca-pay-applications",
+      "q": "What does AIA Document G702 cover, and who certifies it?",
+      "opts": [
+        "The schedule of values; the owner certifies it",
+        "The Application and Certificate for Payment; the contractor submits, the architect certifies, the owner pays",
+        "The certificate of substantial completion; the contractor certifies",
+        "The punch list; the architect certifies"
+      ],
+      "correct": 1,
+      "exp": "G702 = Application and Certificate for Payment. The contractor submits it, the architect certifies it, the owner pays. G703 (Continuation Sheet) is the schedule-of-values breakdown."
+    },
+    {
+      "id": "q033",
+      "topic": "ca-substantial-completion",
+      "q": "What event triggers the start of the contractor's one-year warranty period?",
+      "opts": [
+        "Final completion",
+        "Notice to proceed",
+        "Substantial completion (certified via G704)",
+        "The owner's first occupancy permit"
+      ],
+      "correct": 2,
+      "exp": "Substantial completion, certified by the architect on G704 (Certificate of Substantial Completion). This is also when most retainage is released and the statute of limitations generally begins."
+    },
+    {
+      "id": "q034",
+      "topic": "ca-closeout",
+      "q": "Who prepares the punch list?",
+      "opts": [
+        "The architect",
+        "The owner",
+        "The contractor",
+        "The commissioning agent"
+      ],
+      "correct": 2,
+      "exp": "The contractor prepares the list of incomplete or non-conforming items to resolve before final completion. The architect reviews and verifies it, but the contractor compiles it."
+    },
+    {
+      "id": "q035",
+      "topic": "ca-roles",
+      "q": "Who is responsible for site safety and the contractor's means and methods during construction?",
+      "opts": [
+        "The architect",
+        "The contractor",
+        "The owner",
+        "The building official"
+      ],
+      "correct": 1,
+      "exp": "The contractor. The architect does not control means, methods, or site safety — but must document non-conforming work that creates a life-safety risk. Assuming safety responsibility would expose the architect to liability."
+    },
+    {
+      "id": "q036",
+      "topic": "ca-submittals",
+      "q": "When reviewing the contractor's shop drawings, the architect reviews for:",
+      "opts": [
+        "Dimensional accuracy and quantities",
+        "Conformance with design intent only",
+        "The contractor's pricing",
+        "Means and methods"
+      ],
+      "correct": 1,
+      "exp": "Design intent only. The contractor remains fully responsible for accuracy, dimensions, quantities, and building per the contract documents. Reviewing for accuracy would shift that responsibility onto the architect."
+    },
+    {
+      "id": "q037",
+      "topic": "ca-surety-bonds",
+      "q": "Which set correctly names the three surety bonds — and who purchases them?",
+      "opts": [
+        "Bid, performance, payment — purchased by the contractor",
+        "Bid, builder's risk, payment — purchased by the owner",
+        "Performance, professional liability, payment — purchased by the architect",
+        "Bid, performance, warranty — purchased by the owner"
+      ],
+      "correct": 0,
+      "exp": "Bid, performance, and payment bonds, all purchased by the contractor. A bid bond guarantees the bidder will enter the contract if selected; a performance bond has the surety complete the work if the contractor defaults; a payment bond protects subs from GC nonpayment."
+    },
+    {
+      "id": "q038",
+      "topic": "ce-commissioning",
+      "q": "What is the relationship between the Owner's Project Requirements (OPR) and the Basis of Design (BOD)?",
+      "opts": [
+        "The OPR explains how the design works; the BOD lists owner goals",
+        "The OPR states WHAT the building must do; the BOD explains HOW the design achieves it",
+        "They are two names for the same document",
+        "The BOD is written first, before the OPR"
+      ],
+      "correct": 1,
+      "exp": "OPR = 'what'; BOD = 'how.' The OPR is written first and states functional, environmental, energy, and occupancy requirements. The BOD is more technical, documenting system selection, integration, and sequences of operation that satisfy the OPR."
+    },
+    {
+      "id": "q039",
+      "topic": "ce-commissioning",
+      "q": "The commissioning agent (CxA) on a project is best described as:",
+      "opts": [
+        "A member of the architect's design team",
+        "A subcontractor to the general contractor",
+        "An independent third party hired by the owner",
+        "An employee of the building department"
+      ],
+      "correct": 2,
+      "exp": "An independent third party hired by the owner. The CxA verifies that building systems are installed and operate as intended, working from pre-design through about one year post-occupancy. Fundamental commissioning is a LEED prerequisite."
+    },
+    {
+      "id": "q040",
+      "topic": "ce-poe",
+      "q": "A post-occupancy evaluation (POE) is added to the architect's services using which document, and is classified as:",
+      "opts": [
+        "AIA G704; a basic service",
+        "AIA G802; an additional service",
+        "AIA B101; a basic service",
+        "AIA A201; a contractor obligation"
+      ],
+      "correct": 1,
+      "exp": "AIA G802 (Amendment to the Professional Services Agreement); an additional service. Documenting the POE as a separate contracted service avoids inadvertently resetting the statute-of-limitations clock, which begins at substantial completion."
+    },
+    {
+      "id": "q041",
+      "topic": "ca-rfis",
+      "q": "What is a Request for Information (RFI), and on what AIA form is it issued?",
+      "opts": [
+        "The contractor's payment request; G702",
+        "The contractor's request to clarify something that can't be built as drawn; G716",
+        "The architect's instruction with no cost impact; G710",
+        "The owner's change directive; G714"
+      ],
+      "correct": 1,
+      "exp": "An RFI (G716) is the contractor's mechanism to ask the architect to clarify anything that cannot be built as drawn. If the answer changes cost or schedule, a change order follows. (G702 = pay app; G710 = ASI; CCD = G714.)"
+    },
+    {
+      "id": "q042",
+      "topic": "risk-management",
+      "q": "What are the four recognized methods of managing risk?",
+      "opts": [
+        "Identify, Quantify, Insure, Litigate",
+        "Avoid, Assume, Transfer, Control",
+        "Plan, Do, Check, Adjust",
+        "Accept, Reject, Defer, Escalate"
+      ],
+      "correct": 1,
+      "exp": "Avoid, Assume, Transfer, Control. You can avoid the risk (decline the job), assume it (build it into the fee), transfer it (insurance/indemnification), or control it (QA/QC, documentation). Risk management is about assessing and managing risk — not eliminating it. (Plan-Do-Check-Adjust is the work-plan cycle.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q043",
+      "topic": "risk-management",
+      "q": "Which building typology is generally considered the MOST prone to litigation?",
+      "opts": [
+        "Office buildings",
+        "Schools",
+        "Condominiums",
+        "Shopping centers"
+      ],
+      "correct": 2,
+      "exp": "Condominiums. Occupants have high expectations, and a condo association provides a ready-made entity — with dues, a budget, and often a resident attorney — to bring suit. Residential work in general carries elevated risk from inexperienced, emotionally invested owners.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q044",
+      "topic": "aia-contracts",
+      "q": "How do standard AIA contracts treat consequential damages?",
+      "opts": [
+        "The owner may recover them in full",
+        "The architect's fee caps them",
+        "Both parties mutually waive them",
+        "They are converted to liquidated damages"
+      ],
+      "correct": 2,
+      "exp": "Mutually waived (since 1997). Consequential damages are indirect losses — lost rent, lost business, financing penalties. Direct damages (the cost to fix defective work) are not waived but are typically limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q045",
+      "topic": "agency",
+      "q": "In the owner-architect-contractor structure, the architect functions as:",
+      "opts": [
+        "The owner's agent, acting on the owner's behalf within granted authority",
+        "The contractor's supervisor",
+        "An independent entity with no duty to the owner",
+        "The owner's employee"
+      ],
+      "correct": 0,
+      "exp": "The owner's agent (the owner is the principal). The architect acts on the owner's behalf toward the contractor but only within the authority granted — which is why change orders need the owner's signature. (When interpreting the contract documents, the architect must act as an impartial arbiter per NCARB Rule 2.4.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q046",
+      "topic": "ncarb-rules",
+      "q": "NCARB Model Rule 2.2 states that an architect may never:",
+      "opts": [
+        "Serve as an impartial interpreter of the contract",
+        "Accept compensation from a material or equipment supplier for specifying their products",
+        "Sign and seal documents prepared under their responsible control",
+        "Decline a project for risk reasons"
+      ],
+      "correct": 1,
+      "exp": "Accept supplier compensation for specifying/endorsing products. This rule is absolute — no waiver is possible — because it protects the architect's independent professional judgment. (Rule 5.1 governs sealing only work under your responsible control; Rule 2.4 covers impartial interpretation.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q047",
+      "topic": "aia-contracts",
+      "q": "Which is NOT a contract document?",
+      "opts": [
+        "The drawings",
+        "The specifications",
+        "An executed change order",
+        "An RFI"
+      ],
+      "correct": 3,
+      "exp": "An RFI is not a contract document. Contract documents (drawings, specs, addenda, change orders) legally bind the parties. RFIs, sketches, and field notes are 'instruments of service' — the broader category of everything the architect produces — but they do not modify the contract.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q048",
+      "topic": "ca-submittals",
+      "q": "When the architect reviews a contractor's shop drawing, the architect is responsible for confirming:",
+      "opts": [
+        "The dimensional accuracy of the drawing",
+        "Conformance with the design intent of the contract documents",
+        "The quantities the contractor ordered",
+        "The contractor's means and methods"
+      ],
+      "correct": 1,
+      "exp": "Conformance with the design intent. The contractor is responsible for accuracy, dimensions, quantities, and means/methods. The architect reviews only for design intent, which is why stamps read 'no exceptions taken' rather than 'approved.' Submittals are not contract documents."
+    },
+    {
+      "id": "q049",
+      "topic": "risk-standard-of-care",
+      "q": "An architect designs strictly to the current building code. Under the standard of care, this:",
+      "opts": [
+        "Always fully satisfies the architect's duty",
+        "Gives a 'safe harbor' but may still fall short if a code-minimum design is foreseeably inadequate",
+        "Exceeds the standard of care in every case",
+        "Is prohibited by NCARB rules"
+      ],
+      "correct": 1,
+      "exp": "Gives a safe harbor but may still fall short. Codes set a minimum floor. Meeting them is a defense, but the standard of care can require more when use, location, or shared professional knowledge makes the code-minimum design foreseeably inadequate.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1129 @@
+{
+  "division": "pcm",
+  "name": "Practice Management",
+  "placeholder": false,
+  "topics": [
+    {
+      "id": "b101-basics",
+      "name": "B101 Basics"
+    },
+    {
+      "id": "b101-cost",
+      "name": "B101 Cost"
+    },
+    {
+      "id": "b101-termination",
+      "name": "B101 Termination"
+    },
+    {
+      "id": "b101-copyright",
+      "name": "B101 Copyright"
+    },
+    {
+      "id": "b101-owner-s-duties",
+      "name": "B101 Owner's Duties"
+    },
+    {
+      "id": "dispute-resolution",
+      "name": "Dispute Resolution"
+    },
+    {
+      "id": "b101-claims",
+      "name": "B101 Claims"
+    },
+    {
+      "id": "standard-of-care",
+      "name": "Standard of Care"
+    },
+    {
+      "id": "risk-insurance",
+      "name": "Risk & Insurance"
+    },
+    {
+      "id": "risk",
+      "name": "Risk"
+    },
+    {
+      "id": "earned-value",
+      "name": "Earned Value"
+    },
+    {
+      "id": "a201-ca",
+      "name": "A201 / CA"
+    },
+    {
+      "id": "delivery-methods",
+      "name": "Delivery Methods"
+    },
+    {
+      "id": "ncarb-rules",
+      "name": "NCARB Rules"
+    },
+    {
+      "id": "scope-creep",
+      "name": "Scope Creep"
+    },
+    {
+      "id": "aia-contracts",
+      "name": "AIA Contracts"
+    },
+    {
+      "id": "pcm-s2-finances",
+      "name": "PcM S2: Finances"
+    },
+    {
+      "id": "pcm-s1-ops",
+      "name": "PcM S1: Ops"
+    },
+    {
+      "id": "pcm-s4-entity-types",
+      "name": "PcM S4: Entity Types"
+    },
+    {
+      "id": "pcm-s3-delivery",
+      "name": "PcM S3: Delivery"
+    },
+    {
+      "id": "pcm-s4-methodology",
+      "name": "PcM S4: Methodology"
+    },
+    {
+      "id": "pcm-s3-fees",
+      "name": "PcM S3: Fees"
+    },
+    {
+      "id": "delivery-design-assist",
+      "name": "Delivery: Design-Assist"
+    },
+    {
+      "id": "risk-standard-of-care",
+      "name": "Risk: Standard of Care"
+    },
+    {
+      "id": "pcm-finances",
+      "name": "PcM: Finances"
+    },
+    {
+      "id": "pcm-entity-types",
+      "name": "PcM: Entity Types"
+    },
+    {
+      "id": "pcm-business-ops",
+      "name": "PcM: Business Ops"
+    },
+    {
+      "id": "pcm-fees",
+      "name": "PcM: Fees"
+    },
+    {
+      "id": "pcm-methodology",
+      "name": "PcM: Methodology"
+    },
+    {
+      "id": "risk-management",
+      "name": "Risk Management"
+    },
+    {
+      "id": "agency",
+      "name": "Agency"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c001",
+      "topic": "b101-basics",
+      "front": "What are the five phases of B101 basic services?",
+      "back": "Schematic Design, Design Development, Construction Documents, Bidding/Negotiation, Construction Administration.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c002",
+      "topic": "b101-cost",
+      "front": "What does \"Cost of the Work\" include under B101?",
+      "back": "Contractor's materials, labor, overhead, and profit. Does NOT include the architect's fee, land cost, or contingencies.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c003",
+      "topic": "b101-cost",
+      "front": "If the lowest bid exceeds the owner's budget, what must the architect do?",
+      "back": "Redesign at no additional cost to the owner (and revise consultant drawings too if in scope).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c004",
+      "topic": "b101-termination",
+      "front": "How long does the owner have to terminate the architect for convenience?",
+      "back": "Any time — no waiting period required. Owner pays work-to-date plus overhead and profit.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c005",
+      "topic": "b101-copyright",
+      "front": "What happens to drawing access if the owner terminates the architect for cause?",
+      "back": "Owner retains access (limited license continues). If the architect terminates for cause, the owner loses access.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c006",
+      "topic": "b101-owner-s-duties",
+      "front": "What are the owner's primary responsibilities under B101?",
+      "back": "Provide geotechnical reports, surveys, legal descriptions, building permits (owner pays; contractor pays construction permits), and information about pre-existing hazardous conditions.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c007",
+      "topic": "dispute-resolution",
+      "front": "What is the mandatory first step in AIA dispute resolution?",
+      "back": "The architect first acts as the Initial Decision Maker (IDM), rendering an initial decision on the claim. If that does not resolve it, mediation (non-binding, private) is the mandatory step before arbitration or litigation can proceed.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c008",
+      "topic": "b101-claims",
+      "front": "How long is the claims period under B101?",
+      "back": "10 years from substantial completion — also known as the Statute of Repose (may vary by state).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c009",
+      "topic": "standard-of-care",
+      "front": "Define standard of care.",
+      "back": "Skill, care, and diligence consistent with other architects in the same locality practicing on similar projects at the same time. Not a guarantee of outcomes.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c010",
+      "topic": "standard-of-care",
+      "front": "Why can't the architect accept \"highest standard of care\" language?",
+      "back": "Professional liability insurance will not cover performance beyond the standard of care. Accepting elevated language makes the architect nearly uninsurable. The same applies to other restrictive language — guarantees, warranties, and fiduciary-duty language should all be refused.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c011",
+      "topic": "risk-insurance",
+      "front": "Name the five insurance types required by B101.",
+      "back": "(1) General Liability, (2) Professional Liability (E&O), (3) Automobile Liability, (4) Workers' Compensation, (5) Employer's Liability.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c012",
+      "topic": "risk-insurance",
+      "front": "What is the Spearin Doctrine?",
+      "back": "The contractor has the right to expect accurate and proper plans. The owner — not the contractor — is liable for errors in the drawings.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c013",
+      "topic": "risk-insurance",
+      "front": "What is privity and why does it matter in disputes?",
+      "back": "A legal relationship arising from a contract. In DBB, the contractor has no privity with the architect, so the contractor generally cannot sue the architect directly for economic damages. The same logic applies to the architect's subconsultants: the owner has no privity with, say, the mechanical engineer hired by the architect, so the owner would have to sue the architect — not the sub-consultant directly.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c014",
+      "topic": "risk-insurance",
+      "front": "What does waiver of subrogation mean?",
+      "back": "After paying a claim, insurers waive the right to sue other project parties to recover the payment. Required by A201 for all parties.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c015",
+      "topic": "risk",
+      "front": "What four elements must a plaintiff prove to establish architectural negligence?",
+      "back": "(1) The architect owed a duty, (2) the duty was breached, (3) the breach caused an event, (4) damage occurred.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c016",
+      "topic": "earned-value",
+      "front": "What is SPI and what does SPI < 1.0 mean?",
+      "back": "Schedule Performance Index = Earned Value ÷ Planned Value. SPI < 1.0 means the project is behind schedule.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c017",
+      "topic": "earned-value",
+      "front": "What does CPI < 1.0 mean?",
+      "back": "Cost Performance Index (EV ÷ Actual Cost) < 1.0 means the project is over budget.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c018",
+      "topic": "risk",
+      "front": "Which project type carries the highest litigation risk for architects?",
+      "back": "Condominiums and residential projects.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c019",
+      "topic": "risk",
+      "front": "Name the four methods of managing risk.",
+      "back": "Avoid, Assume, Transfer, Control.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c020",
+      "topic": "a201-ca",
+      "front": "What does A201 say about the architect's role during construction?",
+      "back": "The architect is the contract administrator — not the supervisor of construction. The architect does not control the contractor's means and methods.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c021",
+      "topic": "delivery-methods",
+      "front": "What is the difference between DBB and CM as Constructor?",
+      "back": "In DBB, a GC bids after design is complete. In CMc, the CM is brought on early and assumes construction risk at a GMP established by end of schematic design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c022",
+      "topic": "delivery-methods",
+      "front": "Which delivery method uses AIA A195?",
+      "back": "Integrated Project Delivery (IPD).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c023",
+      "topic": "delivery-methods",
+      "front": "What is \"bridged design-build\"?",
+      "back": "A design architect completes design to approximately 35% and then hands off to a design-build firm. The bridging architect may continue as the owner's advocate.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c024",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.2 of the NCARB Model Rules of Conduct?",
+      "back": "An architect may never accept compensation from material or equipment suppliers for specifying or endorsing their products. No waiver is possible — this rule is absolute.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c025",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 5.1?",
+      "back": "An architect shall sign and seal only technical submissions prepared under the architect's responsible control. Sealing drawings you didn't control is plan-stamping — one of the most frequently disciplined violations.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c026",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.4?",
+      "back": "When the architect serves as an independent interpreter of contract documents, they must render decisions impartially — even though they are paid by the owner.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c027",
+      "topic": "scope-creep",
+      "front": "What does scope creep mean and how should it be managed?",
+      "back": "Incremental additions to program or scope during design. Manage by documenting every change, getting written owner consent, and tying each change to fee and schedule implications.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c028",
+      "topic": "aia-contracts",
+      "front": "What are consequential damages and how does AIA treat them?",
+      "back": "Consequential damages are indirect losses like lost rent, lost business, or loan penalties from delays. AIA contracts mutually waive them (since 1997). Direct damages (cost of fixing work) are limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c029",
+      "topic": "aia-contracts",
+      "front": "What is the difference between contract documents and instruments of service?",
+      "back": "Contract documents legally bind parties to build (drawings, specs, addenda, change orders). Instruments of service is a larger category — everything the architect creates, including sketches, field notes, abandoned designs. RFIs are NOT contract documents.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c030",
+      "topic": "pcm-s2-finances",
+      "front": "What is the utilization rate, and what range do profitable firms typically operate in?",
+      "back": "Utilization = DSE ÷ Total salary expense. Profitable firms typically operate at 0.60–0.65 (AHPP).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c031",
+      "topic": "pcm-s2-finances",
+      "front": "What is the overhead rate formula?",
+      "back": "Total indirect expense ÷ Direct Salary Expense (DSE). Typically 100–200% of DSE.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c032",
+      "topic": "pcm-s2-finances",
+      "front": "What is the break-even DSE multiplier?",
+      "back": "(DSE + Overhead) ÷ DSE = Overhead Rate + 1.0. The firm loses money on any project billed below this multiplier.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c033",
+      "topic": "pcm-s2-finances",
+      "front": "What is the net DSE multiplier?",
+      "back": "Net revenue ÷ DSE. Typical range 3.0–4.0. AHPP example: 3.20 to achieve 20% profit with 156% overhead.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c034",
+      "topic": "pcm-s2-finances",
+      "front": "What is the typical industry profit range per AHPP?",
+      "back": "Reasonably attainable: 10–15% of net revenues. Recent industry average: 11–12%.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c035",
+      "topic": "pcm-s2-finances",
+      "front": "What is the current ratio and what does the target indicate?",
+      "back": "Current Assets ÷ Current Liabilities. Target ≥ 1.5. Measures ability to pay short-term obligations.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c036",
+      "topic": "pcm-s2-finances",
+      "front": "What is the quick ratio?",
+      "back": "(Cash + Accounts Receivable) ÷ Current Liabilities. Target ≥ 1.0. Excludes inventory and prepaid assets.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c037",
+      "topic": "pcm-s2-finances",
+      "front": "What does aged accounts receivable over 90 days signal?",
+      "back": "A collection problem — money billed but not paid within the normal collection window.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c038",
+      "topic": "pcm-s2-finances",
+      "front": "What is payroll burden?",
+      "back": "Costs beyond salary: payroll taxes (FICA), health insurance, paid time off, pension contributions. Expressed as a percentage of base salary.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c039",
+      "topic": "pcm-s1-ops",
+      "front": "What is tail insurance?",
+      "back": "Professional liability coverage that extends after retirement or closure to cover claims for work completed while the firm was active but within the statute of limitations.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c040",
+      "topic": "pcm-s2-finances",
+      "front": "What is the difference between direct and indirect salary?",
+      "back": "Direct salary = compensation for hours charged to projects. Indirect salary = compensation for non-billable hours (admin, marketing, training, vacation).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c041",
+      "topic": "pcm-s2-finances",
+      "front": "What is Net Operating Revenue (NOR)?",
+      "back": "Gross revenue minus consultant fees and reimbursables. It does not count fees paid to cover reimbursable project expenses. NOR pays: direct expenses, indirect expenses, and profit.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c042",
+      "topic": "pcm-s2-finances",
+      "front": "What is the revenue flow hierarchy for an architecture firm?",
+      "back": "Gross Revenue → NOR (minus consultant fees and reimbursables) → Profits Before Taxes (minus employee costs, rent, indirect) → Current Earnings (after taxes).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c043",
+      "topic": "pcm-s2-finances",
+      "front": "What is the difference between accrual and cash basis accounting?",
+      "back": "Accrual counts credits and debts even when unpaid — better for business decisions. Cash counts only actual receipts and payments — used for taxes.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c044",
+      "topic": "pcm-s2-finances",
+      "front": "What is a prospect vs. a suspect in revenue planning?",
+      "back": "Prospect = ≥50% likelihood of becoming a revenue-generating project. Suspect = <50%. For planning, multiply projected fee × likelihood % to estimate expected revenue.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c045",
+      "topic": "pcm-s4-entity-types",
+      "front": "What firm structure provides personal liability protection AND pass-through taxation with no shareholder limit?",
+      "back": "LLC (Limited Liability Company).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c046",
+      "topic": "pcm-s4-entity-types",
+      "front": "What firm structure limits shareholders to 100 and has pass-through taxation?",
+      "back": "S-Corporation.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c047",
+      "topic": "pcm-s4-entity-types",
+      "front": "In a general partnership, who is liable for the firm's debts?",
+      "back": "All partners are jointly and severally liable for all debts — including malpractice by any individual partner.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c048",
+      "topic": "pcm-s4-entity-types",
+      "front": "What is a B-Corp?",
+      "back": "A benefit corporation — a for-profit entity with a social mission embedded in its charter. Directors have legal authority to consider stakeholder interests beyond shareholders.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c049",
+      "topic": "pcm-s1-ops",
+      "front": "What federal act mandates qualifications-based selection (QBS) for federal A&E services?",
+      "back": "The Brooks Act.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c050",
+      "topic": "pcm-s3-delivery",
+      "front": "What is a retainer in the context of architectural fees?",
+      "back": "A pre-payment for the architect's availability or initial services, before work on the project begins. A retainer can also describe an ongoing arrangement where an architect is kept on call for intermittent small work (e.g., periodic updates for a returning client) so a new contract is not needed each time.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c051",
+      "topic": "pcm-s4-methodology",
+      "front": "What is the key difference between a design-led and management-led firm?",
+      "back": "Design-led firms prioritize design quality and may accept lower profit margins. Management-led firms prioritize efficiency, predictability, and financial performance. Both exist on the exam — neither is 'wrong.'",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c052",
+      "topic": "pcm-s1-ops",
+      "front": "What is the architect's role in relation to the owner and contractor (agency)?",
+      "back": "The architect is the agent of the owner (principal) in dealings with the contractor — acting on the owner's behalf, but only within the authority the owner grants. The architect cannot unilaterally bind the owner to changes in cost or scope, which is why change orders require the owner's signature.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c053",
+      "topic": "pcm-s1-ops",
+      "front": "What are the three sources of an architect's duties?",
+      "back": "(1) Contract terms, (2) Legislative enactment (building codes, licensing laws), (3) Conduct — implied duties courts recognize based on how parties have acted.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c092",
+      "topic": "pcm-s3-fees",
+      "front": "What is the bottom-up method of fee determination?",
+      "back": "Break the project into phases and small tasks, estimate hours and staff needed for each, then add contingency. Most accurate but time-consuming. Best for larger projects.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c093",
+      "topic": "pcm-s3-fees",
+      "front": "What is the top-down method of fee determination?",
+      "back": "Start with the gross fee the owner will pay, subtract known expenses to see what's left for design time. Requires experience. Better for smaller jobs.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c094",
+      "topic": "pcm-s3-fees",
+      "front": "What percentage fee is typically charged for residential projects?",
+      "back": "Approximately 15% of the Cost of the Work. Lower for large or economy projects; higher for complex program types.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c095",
+      "topic": "pcm-s3-fees",
+      "front": "What are allowances in bid documents?",
+      "back": "Money set aside in contract documents for products whose final selection may change in price (e.g., window coverings, light fixtures, appliances). The contractor must include all installation costs within the allowance amount.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c096",
+      "topic": "pcm-s3-fees",
+      "front": "What are unit prices in bid documents?",
+      "back": "Used where the type of item is known but the quantity is not (e.g., removal of contaminated soil per cubic yard). Prices are set in the bid; quantity is determined later.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c097",
+      "topic": "pcm-s3-fees",
+      "front": "What are add alternates?",
+      "back": "Optional items priced separately in each bid so the owner can make an informed decision about including them. The owner may choose any bidder after reviewing alternates. The inverse is a deduct alternate — a base-bid item the owner can remove to bring the project within budget.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c098",
+      "topic": "pcm-s3-fees",
+      "front": "What is construction contingency and is it included in the Cost of the Work?",
+      "back": "Money set aside by the owner (not the architect) to cover unforeseen construction costs. It is NOT included in the Cost of the Work for purposes of calculating a percentage-based architect's fee.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c099",
+      "topic": "pcm-s3-fees",
+      "front": "What are the four owner-contractor payment structures?",
+      "back": "(1) Stipulated lump sum — fixed price; (2) Cost plus fixed fee — owner pays costs plus a fixed profit; (3) GMP (Guaranteed Maximum Price) — like cost plus but contractor absorbs costs above the cap; (4) Unit cost — owner pays per unit completed.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c100",
+      "topic": "pcm-s4-entity-types",
+      "front": "What is the difference between a Limited Partnership and an LLP?",
+      "back": "In a Limited Partnership, the general partner manages and carries full personal risk; limited partners (investors) are only liable up to their investment. In an LLP, all partners are protected from each other's malpractice but the general partner still manages.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c101",
+      "topic": "pcm-s4-entity-types",
+      "front": "What is the tax advantage of an S-Corp over an LLC?",
+      "back": "In an S-Corp, only a 'reasonable salary' is subject to income tax and FICA; additional profit distributions can be taxed at the lower investment rate. Note: an LLC is not itself a taxable structure — it must elect a tax classification (S-Corp, partnership, or C-Corp). When taxed as a partnership, all LLC profit is earned income (higher rate + FICA). Electing S-Corp status is best for very profitable small firms.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c102",
+      "topic": "pcm-s4-entity-types",
+      "front": "What is the difference between a strategic alliance, joint venture, and merger?",
+      "back": "Strategic alliance — two firms share resources via a teaming agreement; no new entity formed. Joint venture — two firms create a temporary third entity to pursue a specific commission; profits and risks are shared. Merger — total combination of two firms into one.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c103",
+      "topic": "pcm-s4-entity-types",
+      "front": "Why is a C-Corporation generally inappropriate for most architecture firms?",
+      "back": "C-Corps are double taxed — profits taxed at the corporate level, then dividends taxed again at the individual level. They also require publicly traded stock. Large firms like AECOM are C-Corps, but most architecture firms use LLC or S-Corp.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c114",
+      "topic": "delivery-design-assist",
+      "front": "What is design-assist and how does it differ from design-build?",
+      "back": "Design-assist is a transitional form, not a full delivery method. Specialty subcontractors (curtain wall, structural steel, complex MEP) join during the design/CD phase and advise on fabrication, improving constructability. Unlike design-build, the architect keeps the design relationship with the owner - the subcontractor advises rather than owns the design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c115",
+      "topic": "risk-standard-of-care",
+      "front": "Do building codes set a minimum or a maximum, and what is the 'safe harbor'?",
+      "back": "Codes set a minimum (a floor) for health and safety. Meeting code gives a 'safe harbor' defense, but the standard of care can still require exceeding code minimums when use, location, or shared professional knowledge makes a code-minimum design foreseeably inadequate. The architect resolves the cost-vs-care tension through documentation and clear contract language.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c116",
+      "topic": "b101-copyright",
+      "front": "What happens to the architect's copyright if the owner terminates for cause?",
+      "back": "Owner retains access to the drawings (limited license continues). If the architect terminates for cause, the owner loses access.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c117",
+      "topic": "standard-of-care",
+      "front": "Why can't the architect accept \"highest standard of care\" language in contracts?",
+      "back": "Professional liability insurance will not cover performance beyond the standard of care. Accepting elevated language makes the architect nearly uninsurable.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c118",
+      "topic": "a201-ca",
+      "front": "What does the AIA A201 say about the architect's role during construction?",
+      "back": "The architect is the contract administrator — not the supervisor of construction. The architect does not control the contractor's means and methods.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c119",
+      "topic": "pcm-s2-finances",
+      "front": "What is total working capital?",
+      "back": "Cash + Accounts Receivable. The firm's immediately liquid assets.",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c120",
+      "topic": "pcm-s1-ops",
+      "front": "What federal act mandates qualifications-based selection (QBS) for federal architecture and engineering services?",
+      "back": "The Brooks Act.",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c121",
+      "topic": "pcm-s4-methodology",
+      "front": "What is the key difference between a design-led and management-led firm in the ARE context?",
+      "back": "Design-led firms prioritize design quality and may accept lower profit margins to achieve it. Management-led firms prioritize efficiency, predictability, and financial performance. Both exist on the exam — neither is 'wrong.'",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q001",
+      "topic": "pcm-finances",
+      "q": "Profitable architecture firms typically operate at what utilization rate (per AHPP)?",
+      "opts": [
+        "0.30–0.40",
+        "0.45–0.55",
+        "0.60–0.65",
+        "0.85–0.95"
+      ],
+      "correct": 2,
+      "exp": "0.60–0.65. Utilization rate = Direct Salary Expense ÷ Total Salary Expense — the fraction of paid time that is billable to projects. Below ~0.60 the firm carries too much non-billable time; near 1.0 is unrealistic (everyone needs admin, training, and vacation time)."
+    },
+    {
+      "id": "q002",
+      "topic": "pcm-finances",
+      "q": "How is the overhead rate calculated?",
+      "opts": [
+        "Total indirect expense ÷ Direct Salary Expense",
+        "Net revenue ÷ Direct Salary Expense",
+        "Gross revenue ÷ Total Salary Expense",
+        "Direct Salary Expense ÷ Total Salary Expense"
+      ],
+      "correct": 0,
+      "exp": "Total indirect expense ÷ DSE, typically 100–200% of DSE. (Net revenue ÷ DSE is the net multiplier; DSE ÷ Total Salary is utilization.)"
+    },
+    {
+      "id": "q003",
+      "topic": "pcm-finances",
+      "q": "What does Net Operating Revenue (NOR) represent?",
+      "opts": [
+        "Gross revenue before any deductions",
+        "Gross revenue minus consultant fees and reimbursables",
+        "Profit remaining after taxes",
+        "Revenue minus only employee salaries"
+      ],
+      "correct": 1,
+      "exp": "Gross revenue minus consultant fees and reimbursables. NOR is the money the firm actually controls — it must cover direct expenses, indirect expenses, and profit. Pass-through fees to consultants and reimbursable expenses don't count as the firm's revenue."
+    },
+    {
+      "id": "q004",
+      "topic": "pcm-finances",
+      "q": "A firm's current ratio target should be at least:",
+      "opts": [
+        "0.5",
+        "1.0",
+        "1.5",
+        "3.0"
+      ],
+      "correct": 2,
+      "exp": "≥ 1.5. Current ratio = Current Assets ÷ Current Liabilities, measuring ability to pay short-term obligations. The quick ratio (cash + A/R ÷ current liabilities) has a lower target of ≥ 1.0 because it excludes inventory and prepaid assets."
+    },
+    {
+      "id": "q005",
+      "topic": "pcm-entity-types",
+      "q": "Which firm structure provides personal liability protection AND pass-through taxation with no limit on the number of owners?",
+      "opts": [
+        "S-Corporation",
+        "LLC",
+        "C-Corporation",
+        "General Partnership"
+      ],
+      "correct": 1,
+      "exp": "LLC. An S-Corp also has pass-through taxation but caps shareholders at 100. A C-Corp is double-taxed. A general partnership offers no liability protection — partners are jointly and severally liable."
+    },
+    {
+      "id": "q006",
+      "topic": "pcm-business-ops",
+      "q": "Which federal act mandates qualifications-based selection (QBS) for federal architecture and engineering services?",
+      "opts": [
+        "The Sherman Act",
+        "The Miller Act",
+        "The Brooks Act",
+        "The Spearin Doctrine"
+      ],
+      "correct": 2,
+      "exp": "The Brooks Act. It requires federal agencies to select A&E firms on qualifications first, then negotiate fee — price cannot be the primary selection factor. (The Miller Act governs bonds on federal projects; Spearin is the implied warranty of design adequacy.)"
+    },
+    {
+      "id": "q007",
+      "topic": "pcm-business-ops",
+      "q": "Which insurance type protects a firm specifically against a wrongful-termination lawsuit?",
+      "opts": [
+        "General liability insurance",
+        "Professional liability insurance",
+        "Employment practice liability insurance",
+        "Workers compensation insurance"
+      ],
+      "correct": 2,
+      "exp": "Employment practice liability insurance (EPLI) covers wrongful termination, discrimination, and harassment claims. Professional liability (errors & omissions) covers design negligence; workers comp covers on-the-job injury; general liability covers property damage and bodily injury."
+    },
+    {
+      "id": "q008",
+      "topic": "pcm-entity-types",
+      "q": "Why is a C-Corporation generally inappropriate for most architecture firms?",
+      "opts": [
+        "It offers no liability protection",
+        "Profits are taxed twice — at the corporate level and again as dividends",
+        "It cannot have more than 100 shareholders",
+        "Partners remain personally liable for malpractice"
+      ],
+      "correct": 1,
+      "exp": "Double taxation. Corporate profits are taxed, then dividends to owners are taxed again. Large publicly traded firms (e.g., AECOM) use the C-Corp form, but most firms choose an LLC or S-Corp to avoid the second layer of tax."
+    },
+    {
+      "id": "q009",
+      "topic": "pcm-fees",
+      "q": "What is the typical percentage fee for a residential project, as a share of the Cost of the Work?",
+      "opts": [
+        "~5%",
+        "~15%",
+        "~25%",
+        "~40%"
+      ],
+      "correct": 1,
+      "exp": "~15%. Residential work carries higher fees because of complexity, client involvement, and risk. Large or repetitive/economy projects command lower percentages; highly complex program types run higher."
+    },
+    {
+      "id": "q010",
+      "topic": "pcm-fees",
+      "q": "In bid documents, what is the correct use of a 'unit price'?",
+      "opts": [
+        "A lump sum set aside for items that may change brand or style",
+        "A price per unit used when the item type is known but the quantity is not",
+        "An optional item priced separately for owner decision",
+        "Money the owner reserves for unforeseen construction costs"
+      ],
+      "correct": 1,
+      "exp": "Per-unit pricing when quantity is unknown (e.g., removal of contaminated soil per cubic yard). An allowance covers items whose selection/price may change; an add alternate is an optional priced item; a construction contingency is the owner's reserve for the unforeseen."
+    },
+    {
+      "id": "q011",
+      "topic": "pcm-fees",
+      "q": "Which fee-determination method breaks the project into phases and tasks, estimates hours for each, then adds contingency?",
+      "opts": [
+        "Top-down method",
+        "Bottom-up method",
+        "Percentage-of-construction method",
+        "Multiple-of-DSE method"
+      ],
+      "correct": 1,
+      "exp": "Bottom-up. It is the most accurate but most time-consuming method, best for larger projects. The top-down method starts from the gross fee the owner will pay and subtracts expenses to find what's left for design — faster but reliant on experience, better for small jobs."
+    },
+    {
+      "id": "q012",
+      "topic": "pcm-finances",
+      "q": "In revenue planning, a 'prospect' is distinguished from a 'suspect' by what threshold?",
+      "opts": [
+        "Project fee above $1M",
+        "≥ 50% likelihood of becoming a real project",
+        "A signed contract in hand",
+        "Repeat client status"
+      ],
+      "correct": 1,
+      "exp": "≥ 50% likelihood. A prospect has at least a 50% chance of becoming revenue-generating; a suspect is below 50%. For forecasting, multiply projected fee × likelihood % to estimate expected revenue."
+    },
+    {
+      "id": "q013",
+      "topic": "pcm-finances",
+      "q": "Which statement about accrual vs. cash basis accounting is correct?",
+      "opts": [
+        "Cash basis counts debts and credits before they are paid",
+        "Accrual basis is used only for tax filing",
+        "Accrual basis counts credits and debts even when unpaid; cash basis counts only actual receipts and payments",
+        "They produce identical results in every period"
+      ],
+      "correct": 2,
+      "exp": "Accrual records earned/owed amounts before cash changes hands — better for business decisions. Cash basis counts only money actually received or paid and is typically used for taxes."
+    },
+    {
+      "id": "q014",
+      "topic": "pcm-finances",
+      "q": "Aged accounts receivable sitting beyond 90 days most directly signals:",
+      "opts": [
+        "Strong cash reserves",
+        "A collection problem",
+        "Excess profit",
+        "High utilization"
+      ],
+      "correct": 1,
+      "exp": "A collection problem — work has been billed but not paid within the normal collection window, straining cash flow. It does not indicate profitability or reserves."
+    },
+    {
+      "id": "q015",
+      "topic": "pcm-methodology",
+      "q": "What best describes the difference between a design-led and a management-led firm?",
+      "opts": [
+        "Design-led firms are always more profitable",
+        "Management-led firms refuse complex projects",
+        "Design-led firms prioritize design quality and may accept lower margins; management-led firms prioritize efficiency and financial performance",
+        "Only management-led firms appear on the ARE"
+      ],
+      "correct": 2,
+      "exp": "It's a values/priority distinction, not a right-vs-wrong one. Both models appear on the exam. Design-led practices may trade margin for design excellence; management-led practices optimize for predictability and financial performance."
+    },
+    {
+      "id": "q042",
+      "topic": "risk-management",
+      "q": "What are the four recognized methods of managing risk?",
+      "opts": [
+        "Identify, Quantify, Insure, Litigate",
+        "Avoid, Assume, Transfer, Control",
+        "Plan, Do, Check, Adjust",
+        "Accept, Reject, Defer, Escalate"
+      ],
+      "correct": 1,
+      "exp": "Avoid, Assume, Transfer, Control. You can avoid the risk (decline the job), assume it (build it into the fee), transfer it (insurance/indemnification), or control it (QA/QC, documentation). Risk management is about assessing and managing risk — not eliminating it. (Plan-Do-Check-Adjust is the work-plan cycle.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q043",
+      "topic": "risk-management",
+      "q": "Which building typology is generally considered the MOST prone to litigation?",
+      "opts": [
+        "Office buildings",
+        "Schools",
+        "Condominiums",
+        "Shopping centers"
+      ],
+      "correct": 2,
+      "exp": "Condominiums. Occupants have high expectations, and a condo association provides a ready-made entity — with dues, a budget, and often a resident attorney — to bring suit. Residential work in general carries elevated risk from inexperienced, emotionally invested owners.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q044",
+      "topic": "aia-contracts",
+      "q": "How do standard AIA contracts treat consequential damages?",
+      "opts": [
+        "The owner may recover them in full",
+        "The architect's fee caps them",
+        "Both parties mutually waive them",
+        "They are converted to liquidated damages"
+      ],
+      "correct": 2,
+      "exp": "Mutually waived (since 1997). Consequential damages are indirect losses — lost rent, lost business, financing penalties. Direct damages (the cost to fix defective work) are not waived but are typically limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q045",
+      "topic": "agency",
+      "q": "In the owner-architect-contractor structure, the architect functions as:",
+      "opts": [
+        "The owner's agent, acting on the owner's behalf within granted authority",
+        "The contractor's supervisor",
+        "An independent entity with no duty to the owner",
+        "The owner's employee"
+      ],
+      "correct": 0,
+      "exp": "The owner's agent (the owner is the principal). The architect acts on the owner's behalf toward the contractor but only within the authority granted — which is why change orders need the owner's signature. (When interpreting the contract documents, the architect must act as an impartial arbiter per NCARB Rule 2.4.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q046",
+      "topic": "ncarb-rules",
+      "q": "NCARB Model Rule 2.2 states that an architect may never:",
+      "opts": [
+        "Serve as an impartial interpreter of the contract",
+        "Accept compensation from a material or equipment supplier for specifying their products",
+        "Sign and seal documents prepared under their responsible control",
+        "Decline a project for risk reasons"
+      ],
+      "correct": 1,
+      "exp": "Accept supplier compensation for specifying/endorsing products. This rule is absolute — no waiver is possible — because it protects the architect's independent professional judgment. (Rule 5.1 governs sealing only work under your responsible control; Rule 2.4 covers impartial interpretation.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q047",
+      "topic": "aia-contracts",
+      "q": "Which is NOT a contract document?",
+      "opts": [
+        "The drawings",
+        "The specifications",
+        "An executed change order",
+        "An RFI"
+      ],
+      "correct": 3,
+      "exp": "An RFI is not a contract document. Contract documents (drawings, specs, addenda, change orders) legally bind the parties. RFIs, sketches, and field notes are 'instruments of service' — the broader category of everything the architect produces — but they do not modify the contract.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q049",
+      "topic": "risk-standard-of-care",
+      "q": "An architect designs strictly to the current building code. Under the standard of care, this:",
+      "opts": [
+        "Always fully satisfies the architect's duty",
+        "Gives a 'safe harbor' but may still fall short if a code-minimum design is foreseeably inadequate",
+        "Exceeds the standard of care in every case",
+        "Is prohibited by NCARB rules"
+      ],
+      "correct": 1,
+      "exp": "Gives a safe harbor but may still fall short. Codes set a minimum floor. Meeting them is a defense, but the standard of care can require more when use, location, or shared professional knowledge makes the code-minimum design foreseeably inadequate.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    }
+  ]
+}

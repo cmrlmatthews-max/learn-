@@ -1,0 +1,997 @@
+{
+  "division": "pjm",
+  "name": "Project Management",
+  "placeholder": false,
+  "topics": [
+    {
+      "id": "b101-basics",
+      "name": "B101 Basics"
+    },
+    {
+      "id": "b101-cost",
+      "name": "B101 Cost"
+    },
+    {
+      "id": "b101-termination",
+      "name": "B101 Termination"
+    },
+    {
+      "id": "b101-copyright",
+      "name": "B101 Copyright"
+    },
+    {
+      "id": "b101-owner-s-duties",
+      "name": "B101 Owner's Duties"
+    },
+    {
+      "id": "dispute-resolution",
+      "name": "Dispute Resolution"
+    },
+    {
+      "id": "b101-claims",
+      "name": "B101 Claims"
+    },
+    {
+      "id": "standard-of-care",
+      "name": "Standard of Care"
+    },
+    {
+      "id": "risk-insurance",
+      "name": "Risk & Insurance"
+    },
+    {
+      "id": "risk",
+      "name": "Risk"
+    },
+    {
+      "id": "earned-value",
+      "name": "Earned Value"
+    },
+    {
+      "id": "a201-ca",
+      "name": "A201 / CA"
+    },
+    {
+      "id": "delivery-methods",
+      "name": "Delivery Methods"
+    },
+    {
+      "id": "ncarb-rules",
+      "name": "NCARB Rules"
+    },
+    {
+      "id": "scope-creep",
+      "name": "Scope Creep"
+    },
+    {
+      "id": "aia-contracts",
+      "name": "AIA Contracts"
+    },
+    {
+      "id": "pjm-s2-work-planning",
+      "name": "PjM S2: Work Planning"
+    },
+    {
+      "id": "pjm-s2-scheduling",
+      "name": "PjM S2: Scheduling"
+    },
+    {
+      "id": "pjm-s2-documentation",
+      "name": "PjM S2: Documentation"
+    },
+    {
+      "id": "pjm-s3-contracts",
+      "name": "PjM S3: Contracts"
+    },
+    {
+      "id": "pjm-s4-execution",
+      "name": "PjM S4: Execution"
+    },
+    {
+      "id": "pjm-s4-ahj",
+      "name": "PjM S4: AHJ"
+    },
+    {
+      "id": "pjm-s5-qc",
+      "name": "PjM S5: QC"
+    },
+    {
+      "id": "pjm-delivery-methods",
+      "name": "PjM: Delivery Methods"
+    },
+    {
+      "id": "delivery-design-assist",
+      "name": "Delivery: Design-Assist"
+    },
+    {
+      "id": "risk-standard-of-care",
+      "name": "Risk: Standard of Care"
+    },
+    {
+      "id": "pjm-scheduling",
+      "name": "PjM: Scheduling"
+    },
+    {
+      "id": "pjm-contracts",
+      "name": "PjM: Contracts"
+    },
+    {
+      "id": "pjm-work-planning",
+      "name": "PjM: Work Planning"
+    },
+    {
+      "id": "pjm-consultants",
+      "name": "PjM: Consultants"
+    },
+    {
+      "id": "pjm-ahj",
+      "name": "PjM: AHJ"
+    },
+    {
+      "id": "pjm-qc",
+      "name": "PjM: QC"
+    },
+    {
+      "id": "risk-management",
+      "name": "Risk Management"
+    },
+    {
+      "id": "agency",
+      "name": "Agency"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c001",
+      "topic": "b101-basics",
+      "front": "What are the five phases of B101 basic services?",
+      "back": "Schematic Design, Design Development, Construction Documents, Bidding/Negotiation, Construction Administration.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c002",
+      "topic": "b101-cost",
+      "front": "What does \"Cost of the Work\" include under B101?",
+      "back": "Contractor's materials, labor, overhead, and profit. Does NOT include the architect's fee, land cost, or contingencies.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c003",
+      "topic": "b101-cost",
+      "front": "If the lowest bid exceeds the owner's budget, what must the architect do?",
+      "back": "Redesign at no additional cost to the owner (and revise consultant drawings too if in scope).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c004",
+      "topic": "b101-termination",
+      "front": "How long does the owner have to terminate the architect for convenience?",
+      "back": "Any time — no waiting period required. Owner pays work-to-date plus overhead and profit.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c005",
+      "topic": "b101-copyright",
+      "front": "What happens to drawing access if the owner terminates the architect for cause?",
+      "back": "Owner retains access (limited license continues). If the architect terminates for cause, the owner loses access.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c006",
+      "topic": "b101-owner-s-duties",
+      "front": "What are the owner's primary responsibilities under B101?",
+      "back": "Provide geotechnical reports, surveys, legal descriptions, building permits (owner pays; contractor pays construction permits), and information about pre-existing hazardous conditions.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c007",
+      "topic": "dispute-resolution",
+      "front": "What is the mandatory first step in AIA dispute resolution?",
+      "back": "The architect first acts as the Initial Decision Maker (IDM), rendering an initial decision on the claim. If that does not resolve it, mediation (non-binding, private) is the mandatory step before arbitration or litigation can proceed.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c008",
+      "topic": "b101-claims",
+      "front": "How long is the claims period under B101?",
+      "back": "10 years from substantial completion — also known as the Statute of Repose (may vary by state).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c009",
+      "topic": "standard-of-care",
+      "front": "Define standard of care.",
+      "back": "Skill, care, and diligence consistent with other architects in the same locality practicing on similar projects at the same time. Not a guarantee of outcomes.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c010",
+      "topic": "standard-of-care",
+      "front": "Why can't the architect accept \"highest standard of care\" language?",
+      "back": "Professional liability insurance will not cover performance beyond the standard of care. Accepting elevated language makes the architect nearly uninsurable. The same applies to other restrictive language — guarantees, warranties, and fiduciary-duty language should all be refused.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c011",
+      "topic": "risk-insurance",
+      "front": "Name the five insurance types required by B101.",
+      "back": "(1) General Liability, (2) Professional Liability (E&O), (3) Automobile Liability, (4) Workers' Compensation, (5) Employer's Liability.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c012",
+      "topic": "risk-insurance",
+      "front": "What is the Spearin Doctrine?",
+      "back": "The contractor has the right to expect accurate and proper plans. The owner — not the contractor — is liable for errors in the drawings.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c013",
+      "topic": "risk-insurance",
+      "front": "What is privity and why does it matter in disputes?",
+      "back": "A legal relationship arising from a contract. In DBB, the contractor has no privity with the architect, so the contractor generally cannot sue the architect directly for economic damages. The same logic applies to the architect's subconsultants: the owner has no privity with, say, the mechanical engineer hired by the architect, so the owner would have to sue the architect — not the sub-consultant directly.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c014",
+      "topic": "risk-insurance",
+      "front": "What does waiver of subrogation mean?",
+      "back": "After paying a claim, insurers waive the right to sue other project parties to recover the payment. Required by A201 for all parties.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c015",
+      "topic": "risk",
+      "front": "What four elements must a plaintiff prove to establish architectural negligence?",
+      "back": "(1) The architect owed a duty, (2) the duty was breached, (3) the breach caused an event, (4) damage occurred.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c016",
+      "topic": "earned-value",
+      "front": "What is SPI and what does SPI < 1.0 mean?",
+      "back": "Schedule Performance Index = Earned Value ÷ Planned Value. SPI < 1.0 means the project is behind schedule.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c017",
+      "topic": "earned-value",
+      "front": "What does CPI < 1.0 mean?",
+      "back": "Cost Performance Index (EV ÷ Actual Cost) < 1.0 means the project is over budget.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c018",
+      "topic": "risk",
+      "front": "Which project type carries the highest litigation risk for architects?",
+      "back": "Condominiums and residential projects.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c019",
+      "topic": "risk",
+      "front": "Name the four methods of managing risk.",
+      "back": "Avoid, Assume, Transfer, Control.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c020",
+      "topic": "a201-ca",
+      "front": "What does A201 say about the architect's role during construction?",
+      "back": "The architect is the contract administrator — not the supervisor of construction. The architect does not control the contractor's means and methods.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c021",
+      "topic": "delivery-methods",
+      "front": "What is the difference between DBB and CM as Constructor?",
+      "back": "In DBB, a GC bids after design is complete. In CMc, the CM is brought on early and assumes construction risk at a GMP established by end of schematic design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c022",
+      "topic": "delivery-methods",
+      "front": "Which delivery method uses AIA A195?",
+      "back": "Integrated Project Delivery (IPD).",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c023",
+      "topic": "delivery-methods",
+      "front": "What is \"bridged design-build\"?",
+      "back": "A design architect completes design to approximately 35% and then hands off to a design-build firm. The bridging architect may continue as the owner's advocate.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c024",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.2 of the NCARB Model Rules of Conduct?",
+      "back": "An architect may never accept compensation from material or equipment suppliers for specifying or endorsing their products. No waiver is possible — this rule is absolute.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c025",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 5.1?",
+      "back": "An architect shall sign and seal only technical submissions prepared under the architect's responsible control. Sealing drawings you didn't control is plan-stamping — one of the most frequently disciplined violations.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c026",
+      "topic": "ncarb-rules",
+      "front": "What is Rule 2.4?",
+      "back": "When the architect serves as an independent interpreter of contract documents, they must render decisions impartially — even though they are paid by the owner.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c027",
+      "topic": "scope-creep",
+      "front": "What does scope creep mean and how should it be managed?",
+      "back": "Incremental additions to program or scope during design. Manage by documenting every change, getting written owner consent, and tying each change to fee and schedule implications.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c028",
+      "topic": "aia-contracts",
+      "front": "What are consequential damages and how does AIA treat them?",
+      "back": "Consequential damages are indirect losses like lost rent, lost business, or loan penalties from delays. AIA contracts mutually waive them (since 1997). Direct damages (cost of fixing work) are limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c029",
+      "topic": "aia-contracts",
+      "front": "What is the difference between contract documents and instruments of service?",
+      "back": "Contract documents legally bind parties to build (drawings, specs, addenda, change orders). Instruments of service is a larger category — everything the architect creates, including sketches, field notes, abandoned designs. RFIs are NOT contract documents.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c054",
+      "topic": "pjm-s2-work-planning",
+      "front": "What is a work plan and what does it contain?",
+      "back": "A 2-page project management document covering: project description, deliverables, team organization, responsibilities matrix, preliminary schedule, staffing, delivery method, budget, profit plan.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c055",
+      "topic": "pjm-s2-work-planning",
+      "front": "What is the PDCA cycle?",
+      "back": "Plan, Do, Check, Adjust — the iterative project management cycle applied to the work plan.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c056",
+      "topic": "pjm-s2-scheduling",
+      "front": "What distinguishes a Gantt chart from a PERT diagram?",
+      "back": "Gantt charts show task duration on a timeline. PERT diagrams show task sequence and dependencies but are less specific about duration.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c057",
+      "topic": "pjm-s2-scheduling",
+      "front": "What is the critical path?",
+      "back": "The longest sequence of dependent tasks in a project — any delay on the critical path extends the total project duration.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c058",
+      "topic": "pjm-s2-scheduling",
+      "front": "What is float/slack?",
+      "back": "Total float = total project slack before end date slips. Free float = delay a specific task can absorb without delaying the next task.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c059",
+      "topic": "pjm-s2-documentation",
+      "front": "What is contemporaneous documentation?",
+      "back": "Real-time recording of non-routine project events, communications, and decisions. Facts only — no speculation.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c060",
+      "topic": "pjm-s3-contracts",
+      "front": "What does C401 govern?",
+      "back": "The Architect-Consultant Agreement — the contract between the architect and the structural, mechanical, electrical, or other design consultants.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c061",
+      "topic": "pjm-s3-contracts",
+      "front": "What is the architect's role relative to the consultant under C401?",
+      "back": "The architect acts as the 'owner' in the architect-consultant relationship, with obligations and rights mirroring those in B101.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c062",
+      "topic": "pjm-s3-contracts",
+      "front": "What special rule governs subconsulting under C401?",
+      "back": "The consultant cannot sub-out work to a subconsultant without the architect's written permission.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c063",
+      "topic": "pjm-s3-contracts",
+      "front": "When is the GMP typically established in a CM-as-Constructor arrangement?",
+      "back": "By the end of schematic design.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c064",
+      "topic": "pjm-s3-contracts",
+      "front": "What AIA document governs the owner-contractor relationship in DBB?",
+      "back": "A101 (Standard Form of Agreement) together with A201 (General Conditions).",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c065",
+      "topic": "pjm-s4-execution",
+      "front": "What should the architect do if a construction estimate exceeds the owner's budget?",
+      "back": "Notify the owner immediately. Under B101, if bids exceed the fixed limit of construction cost, the architect must redesign at no additional cost.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c066",
+      "topic": "pjm-s4-ahj",
+      "front": "Who are examples of Authorities Having Jurisdiction (AHJ)?",
+      "back": "Zoning commission, building department (plan review/permits), fire marshal, historic preservation commission, accessibility enforcement agencies.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c067",
+      "topic": "pjm-s5-qc",
+      "front": "What does \"constructability review\" test in the QC process?",
+      "back": "Whether the design can actually be built as drawn — sequencing, access, tolerances, material availability, and contractor means and methods.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c068",
+      "topic": "pjm-s5-qc",
+      "front": "What is project perfection syndrome?",
+      "back": "Over-detailing or over-designing beyond what the project phase or budget requires. The law of diminishing returns applies — excessive quality costs time and money without proportional benefit.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c104",
+      "topic": "pjm-delivery-methods",
+      "front": "What are the three DBB bid types and how do they differ?",
+      "back": "Competitive bid — open to all qualified bidders; lowest responsible bidder wins. Invited bid — limited to pre-qualified contractors; best value rather than pure cost. Negotiated bid (also called a 'negotiated select team') — a GC works with the architect from the beginning; price is negotiated with the owner. Per NCARB it is the most expensive DBB option, and little actual negotiation occurs because the contractor is brought on early.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c105",
+      "topic": "pjm-delivery-methods",
+      "front": "What is the difference between a responsive and responsible bidder?",
+      "back": "A responsive bid addresses all requirements in the solicitation. A responsible bidder is qualified to perform the work. Both are required for award in DBB.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c106",
+      "topic": "pjm-delivery-methods",
+      "front": "What is the DBB bid process sequence?",
+      "back": "Owner issues RFP → pre-bid conference → contractor questions answered and distributed as addenda → bids opened publicly → award to lowest responsive and responsible bidder (or best value, depending on bid type). Late bids are never accepted — no matter how valid the excuse. Because bids are opened publicly and at the same time, a late bidder could know competitors' numbers, giving an unfair advantage.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c107",
+      "topic": "pjm-delivery-methods",
+      "front": "What is phased construction and how does it differ from fast-track?",
+      "back": "Phased construction staggers occupancy so portions open while others continue — used for airports, staged funding, or incremental growth. Fast-track overlaps design and construction phases to compress overall schedule. Both can require a CM; fast-track must be charged as an additional service. Fast-track also raises the architect's risk of coordination errors from the compressed schedule — the additional-service clause typically includes language releasing the architect from responsibility for that added margin of error.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c108",
+      "topic": "pjm-delivery-methods",
+      "front": "What are the three IPD variants?",
+      "back": "(1) Single Purpose Entity — highest risk/reward; all parties in a shared legal entity. (2) Project Alliance — shared risk without a new entity. (3) Relational Contract — least formal; parties agree not to sue each other and tie bonuses to project performance.",
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c114",
+      "topic": "delivery-design-assist",
+      "front": "What is design-assist and how does it differ from design-build?",
+      "back": "Design-assist is a transitional form, not a full delivery method. Specialty subcontractors (curtain wall, structural steel, complex MEP) join during the design/CD phase and advise on fabrication, improving constructability. Unlike design-build, the architect keeps the design relationship with the owner - the subcontractor advises rather than owns the design.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c115",
+      "topic": "risk-standard-of-care",
+      "front": "Do building codes set a minimum or a maximum, and what is the 'safe harbor'?",
+      "back": "Codes set a minimum (a floor) for health and safety. Meeting code gives a 'safe harbor' defense, but the standard of care can still require exceeding code minimums when use, location, or shared professional knowledge makes a code-minimum design foreseeably inadequate. The architect resolves the cost-vs-care tension through documentation and clear contract language.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ],
+      "source": "Cade study aid (ARE PcM PjM CE Study Aid.html)"
+    },
+    {
+      "id": "c116",
+      "topic": "b101-copyright",
+      "front": "What happens to the architect's copyright if the owner terminates for cause?",
+      "back": "Owner retains access to the drawings (limited license continues). If the architect terminates for cause, the owner loses access.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c117",
+      "topic": "standard-of-care",
+      "front": "Why can't the architect accept \"highest standard of care\" language in contracts?",
+      "back": "Professional liability insurance will not cover performance beyond the standard of care. Accepting elevated language makes the architect nearly uninsurable.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c118",
+      "topic": "a201-ca",
+      "front": "What does the AIA A201 say about the architect's role during construction?",
+      "back": "The architect is the contract administrator — not the supervisor of construction. The architect does not control the contractor's means and methods.",
+      "shared": [
+        "pcm",
+        "pjm"
+      ],
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c122",
+      "topic": "pjm-s2-documentation",
+      "front": "What type of communication is produced at a project meeting?",
+      "back": "Meeting minutes — record date, attendees, items discussed, decisions made, and action items with assigned owners.",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c123",
+      "topic": "pjm-s4-execution",
+      "front": "What is the key documentation difference between DBB and design-build delivery?",
+      "back": "DBB requires complete, fully coordinated CDs before construction. Design-build may use bridging documents or performance specifications with less drawing detail.",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c124",
+      "topic": "pjm-s5-qc",
+      "front": "What is the difference between inspection-based and process-based quality controls?",
+      "back": "Inspection-based requires a human reviewer (third-party plan check). Process-based is semi-automated (BIM clash detection, automated code checking).",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "c125",
+      "topic": "pjm-s5-qc",
+      "front": "What does \"corporate memory\" mean in QM?",
+      "back": "The institutional accumulated knowledge of a firm — lessons learned, reliable subcontractors, building department contacts, past project details. Organizing it is a QC function.",
+      "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q016",
+      "topic": "pjm-scheduling",
+      "q": "The critical path in a project schedule is:",
+      "opts": [
+        "The shortest sequence of tasks",
+        "The longest sequence of dependent tasks — any delay on it extends the whole project",
+        "The set of tasks with the most float",
+        "The path with the most parallel activities"
+      ],
+      "correct": 1,
+      "exp": "The longest chain of dependent tasks. It determines the minimum project duration; any slip on a critical-path activity pushes out the finish date. Tasks off the critical path have float."
+    },
+    {
+      "id": "q017",
+      "topic": "pjm-scheduling",
+      "q": "What is 'free float'?",
+      "opts": [
+        "Total slack before the project end date slips",
+        "The delay a specific task can absorb without delaying the next task",
+        "Time built in for weather days",
+        "Unbillable time charged to overhead"
+      ],
+      "correct": 1,
+      "exp": "Delay a task can absorb without affecting its successor. Total float is the slack available before the project's end date itself slips."
+    },
+    {
+      "id": "q018",
+      "topic": "pjm-contracts",
+      "q": "AIA Document C401 governs which relationship?",
+      "opts": [
+        "Owner–Architect",
+        "Owner–Contractor",
+        "Architect–Consultant",
+        "Contractor–Subcontractor"
+      ],
+      "correct": 2,
+      "exp": "Architect–Consultant. Under C401 the architect acts as the 'owner' toward the consultant, with rights and duties mirroring B101. The consultant may not sub out work without the architect's written permission."
+    },
+    {
+      "id": "q019",
+      "topic": "pjm-work-planning",
+      "q": "A project work plan is best described as:",
+      "opts": [
+        "A single-line construction schedule",
+        "A short management document covering scope, team, responsibilities, schedule, staffing, delivery method, budget, and profit plan",
+        "The owner-architect contract",
+        "The contractor's means-and-methods document"
+      ],
+      "correct": 1,
+      "exp": "A concise (~2-page) management roadmap covering project description, deliverables, team organization, a responsibilities matrix, preliminary schedule, staffing, delivery method, budget, and profit plan. It is iterated using the Plan-Do-Check-Adjust (PDCA) cycle."
+    },
+    {
+      "id": "q020",
+      "topic": "pjm-scheduling",
+      "q": "How does a Gantt chart differ from a PERT diagram?",
+      "opts": [
+        "Gantt shows dependencies only; PERT shows durations only",
+        "Gantt shows task duration on a timeline; PERT shows sequence and dependencies",
+        "They are identical",
+        "Only PERT can show a critical path"
+      ],
+      "correct": 1,
+      "exp": "Gantt = duration on a timeline; PERT = sequence and dependencies. Gantt bars make durations and overlaps visual; PERT (network) diagrams emphasize the order and interdependence of tasks but are less precise about duration."
+    },
+    {
+      "id": "q021",
+      "topic": "pjm-contracts",
+      "q": "In a CM-as-Constructor (CMc) arrangement, the Guaranteed Maximum Price is typically established:",
+      "opts": [
+        "Before schematic design begins",
+        "By the end of schematic design",
+        "At 100% construction documents",
+        "At substantial completion"
+      ],
+      "correct": 1,
+      "exp": "By the end of schematic design. The CM is engaged early and commits to a GMP once enough design exists to price the work, assuming construction risk above the cap."
+    },
+    {
+      "id": "q022",
+      "topic": "pjm-consultants",
+      "q": "Which group of consultants typically contracts DIRECTLY with the architect (not the owner)?",
+      "opts": [
+        "Geotechnical engineer and hazardous-materials consultant",
+        "Surveyor and permitting consultant",
+        "Civil, landscape, lighting, and MEP",
+        "Demolition contractor and subcontractors"
+      ],
+      "correct": 2,
+      "exp": "Civil, landscape, lighting, and MEP are typically the architect's sub-consultants. Site-related parties — surveyor, geotechnical engineer, hazardous-materials consultant, permitting — are usually contracted by the owner, because the owner is responsible for the site."
+    },
+    {
+      "id": "q023",
+      "topic": "pjm-ahj",
+      "q": "Which of the following is an example of an Authority Having Jurisdiction (AHJ)?",
+      "opts": [
+        "The structural engineer",
+        "The fire marshal",
+        "The general contractor",
+        "The owner's lender"
+      ],
+      "correct": 1,
+      "exp": "The fire marshal. AHJs enforce codes and approvals — zoning commissions, building departments (plan review/permits), fire marshals, historic preservation commissions, and accessibility enforcement agencies. Design team members and lenders are not AHJs."
+    },
+    {
+      "id": "q024",
+      "topic": "pjm-qc",
+      "q": "A constructability review primarily tests whether:",
+      "opts": [
+        "The design meets the owner's budget",
+        "The design can actually be built as drawn",
+        "The fee covers the scope",
+        "The drawings match the specifications"
+      ],
+      "correct": 1,
+      "exp": "Whether it can be built as drawn — checking sequencing, access, tolerances, material availability, and means-and-methods feasibility. Budget and fee are separate concerns."
+    },
+    {
+      "id": "q025",
+      "topic": "pjm-delivery-methods",
+      "q": "What is the difference between a 'responsive' and a 'responsible' bidder in design-bid-build?",
+      "opts": [
+        "Responsive = qualified to do the work; responsible = bid on time",
+        "Responsive = bid addresses all solicitation requirements; responsible = qualified/capable of performing",
+        "They mean the same thing",
+        "Responsive applies only to public work"
+      ],
+      "correct": 1,
+      "exp": "Responsive addresses all requirements; responsible is qualified to perform. Award in DBB requires both — the lowest responsive and responsible bidder (or best value, depending on bid type)."
+    },
+    {
+      "id": "q026",
+      "topic": "pjm-delivery-methods",
+      "q": "Why are late bids never accepted in a public design-bid-build opening, regardless of excuse?",
+      "opts": [
+        "It would violate the architect's license",
+        "Bids are opened publicly at the same time, so a late bidder could know competitors' numbers — an unfair advantage",
+        "The owner lacks authority to extend deadlines",
+        "Late bids are automatically the lowest"
+      ],
+      "correct": 1,
+      "exp": "To preserve a level playing field. Because bids open publicly and simultaneously, accepting a late bid could let that bidder undercut the now-known competing prices. The rule is absolute — no exceptions."
+    },
+    {
+      "id": "q027",
+      "topic": "pjm-delivery-methods",
+      "q": "Which AIA agreement is associated with Integrated Project Delivery (IPD)?",
+      "opts": [
+        "A101",
+        "A195",
+        "B101",
+        "A201"
+      ],
+      "correct": 1,
+      "exp": "A195. IPD shares risk and reward among owner, architect, and contractor. A101 is the owner-contractor agreement (DBB), A201 the general conditions, and B101 the owner-architect agreement."
+    },
+    {
+      "id": "q042",
+      "topic": "risk-management",
+      "q": "What are the four recognized methods of managing risk?",
+      "opts": [
+        "Identify, Quantify, Insure, Litigate",
+        "Avoid, Assume, Transfer, Control",
+        "Plan, Do, Check, Adjust",
+        "Accept, Reject, Defer, Escalate"
+      ],
+      "correct": 1,
+      "exp": "Avoid, Assume, Transfer, Control. You can avoid the risk (decline the job), assume it (build it into the fee), transfer it (insurance/indemnification), or control it (QA/QC, documentation). Risk management is about assessing and managing risk — not eliminating it. (Plan-Do-Check-Adjust is the work-plan cycle.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q043",
+      "topic": "risk-management",
+      "q": "Which building typology is generally considered the MOST prone to litigation?",
+      "opts": [
+        "Office buildings",
+        "Schools",
+        "Condominiums",
+        "Shopping centers"
+      ],
+      "correct": 2,
+      "exp": "Condominiums. Occupants have high expectations, and a condo association provides a ready-made entity — with dues, a budget, and often a resident attorney — to bring suit. Residential work in general carries elevated risk from inexperienced, emotionally invested owners.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q044",
+      "topic": "aia-contracts",
+      "q": "How do standard AIA contracts treat consequential damages?",
+      "opts": [
+        "The owner may recover them in full",
+        "The architect's fee caps them",
+        "Both parties mutually waive them",
+        "They are converted to liquidated damages"
+      ],
+      "correct": 2,
+      "exp": "Mutually waived (since 1997). Consequential damages are indirect losses — lost rent, lost business, financing penalties. Direct damages (the cost to fix defective work) are not waived but are typically limited to the architect's fee.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q045",
+      "topic": "agency",
+      "q": "In the owner-architect-contractor structure, the architect functions as:",
+      "opts": [
+        "The owner's agent, acting on the owner's behalf within granted authority",
+        "The contractor's supervisor",
+        "An independent entity with no duty to the owner",
+        "The owner's employee"
+      ],
+      "correct": 0,
+      "exp": "The owner's agent (the owner is the principal). The architect acts on the owner's behalf toward the contractor but only within the authority granted — which is why change orders need the owner's signature. (When interpreting the contract documents, the architect must act as an impartial arbiter per NCARB Rule 2.4.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q046",
+      "topic": "ncarb-rules",
+      "q": "NCARB Model Rule 2.2 states that an architect may never:",
+      "opts": [
+        "Serve as an impartial interpreter of the contract",
+        "Accept compensation from a material or equipment supplier for specifying their products",
+        "Sign and seal documents prepared under their responsible control",
+        "Decline a project for risk reasons"
+      ],
+      "correct": 1,
+      "exp": "Accept supplier compensation for specifying/endorsing products. This rule is absolute — no waiver is possible — because it protects the architect's independent professional judgment. (Rule 5.1 governs sealing only work under your responsible control; Rule 2.4 covers impartial interpretation.)",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q047",
+      "topic": "aia-contracts",
+      "q": "Which is NOT a contract document?",
+      "opts": [
+        "The drawings",
+        "The specifications",
+        "An executed change order",
+        "An RFI"
+      ],
+      "correct": 3,
+      "exp": "An RFI is not a contract document. Contract documents (drawings, specs, addenda, change orders) legally bind the parties. RFIs, sketches, and field notes are 'instruments of service' — the broader category of everything the architect produces — but they do not modify the contract.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    },
+    {
+      "id": "q049",
+      "topic": "risk-standard-of-care",
+      "q": "An architect designs strictly to the current building code. Under the standard of care, this:",
+      "opts": [
+        "Always fully satisfies the architect's duty",
+        "Gives a 'safe harbor' but may still fall short if a code-minimum design is foreseeably inadequate",
+        "Exceeds the standard of care in every case",
+        "Is prohibited by NCARB rules"
+      ],
+      "correct": 1,
+      "exp": "Gives a safe harbor but may still fall short. Codes set a minimum floor. Meeting them is a defense, but the standard of care can require more when use, location, or shared professional knowledge makes the code-minimum design foreseeably inadequate.",
+      "shared": [
+        "pcm",
+        "pjm",
+        "ce"
+      ]
+    }
+  ]
+}
