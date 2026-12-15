@@ -1,0 +1,93 @@
+/* ARE Cube theme for the shared tokens.
+   Load after /shared-ui/tokens.css. Calm drafting-paper light scheme and a blueprint dark scheme.
+   Check: node /shared-ui/check/contrast.mjs /shared-ui/tokens.css are/css/theme.css */
+
+:root {
+  color-scheme: light dark;
+
+  /* Module-only values. */
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --grid-line: color-mix(in srgb, var(--text) 7%, transparent);
+  --cube-edge: color-mix(in srgb, var(--accent) 55%, var(--border-control));
+
+  --bg: #F1F0EC;
+  --surface: #FAFAF7;
+  --surface-raised: #FFFFFF;
+  --border: #D3D1C9;
+  --border-control: #6A6D70;
+  --text: #1B1F22;
+  --text-muted: #464C52;
+  --text-faint: #565C62;
+  --accent: #1F5F7A;
+  --accent-text: #1F5F7A;
+  --on-accent: #FFFFFF;
+  --success: #1E6B47;
+  --on-success: #FFFFFF;
+  --warning: #E0A800;
+  --on-warning: #1B1F22;
+  --danger: #A8281D;
+  --danger-text: #A8281D;
+  --on-danger: #FFFFFF;
+  --focus: #1F5F7A;
+  --focus-inner: #FFFFFF;
+  --scrim: rgba(13, 19, 23, 0.5);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-scheme="light"]) {
+    --bg: #0D1317;
+    --surface: #141C22;
+    --surface-raised: #1B252C;
+    --border: #2A3640;
+    --border-control: #7F8E9A;
+    --text: #E8EDF0;
+    --text-muted: #B2BDC6;
+    --text-faint: #96A3AE;
+    --accent: #6FB6D4;
+    --accent-text: #7EC2DF;
+    --on-accent: #08161D;
+    --success: #4DB884;
+    --on-success: #052013;
+    --warning: #E7B416;
+    --on-warning: #1B1F22;
+    --danger: #C0392E;
+    --danger-text: #FF9A90;
+    --on-danger: #FFFFFF;
+    --focus: #8CCBE6;
+    --focus-inner: #0D1317;
+    --scrim: rgba(0, 0, 0, 0.62);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.55);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+  }
+}
+
+:root[data-scheme="light"] { color-scheme: light; }
+
+:root[data-scheme="dark"] {
+  color-scheme: dark;
+  --bg: #0D1317;
+  --surface: #141C22;
+  --surface-raised: #1B252C;
+  --border: #2A3640;
+  --border-control: #7F8E9A;
+  --text: #E8EDF0;
+  --text-muted: #B2BDC6;
+  --text-faint: #96A3AE;
+  --accent: #6FB6D4;
+  --accent-text: #7EC2DF;
+  --on-accent: #08161D;
+  --success: #4DB884;
+  --on-success: #052013;
+  --warning: #E7B416;
+  --on-warning: #1B1F22;
+  --danger: #C0392E;
+  --danger-text: #FF9A90;
+  --on-danger: #FFFFFF;
+  --focus: #8CCBE6;
+  --focus-inner: #0D1317;
+  --scrim: rgba(0, 0, 0, 0.62);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
