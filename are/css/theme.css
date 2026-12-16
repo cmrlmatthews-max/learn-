@@ -1,64 +1,92 @@
-/* ARE Cube theme for the shared tokens.
-   Load after /shared-ui/tokens.css. Calm drafting-paper light scheme and a blueprint dark scheme.
+/* ARE Cube theme for the shared tokens: a blueprint.
+   Dark is the blueprint (deep navy ground, white and pale-cyan line work). Light is a whiteprint
+   (white ground, navy lines). Each division keeps its own accent as a line and tint color.
+   Load after /shared-ui/tokens.css.
    Check: node /shared-ui/check/contrast.mjs /shared-ui/tokens.css are/css/theme.css */
 
 :root {
   color-scheme: light dark;
 
   /* Module-only values. */
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  --grid-line: color-mix(in srgb, var(--text) 7%, transparent);
-  --cube-edge: color-mix(in srgb, var(--accent) 55%, var(--border-control));
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cube-edge: color-mix(in srgb, var(--accent) 70%, var(--border-control));
 
-  --bg: #F1F0EC;
-  --surface: #FAFAF7;
+  --bg: #F3F7FB;
+  --surface: #FFFFFF;
   --surface-raised: #FFFFFF;
-  --border: #D3D1C9;
-  --border-control: #6A6D70;
-  --text: #1B1F22;
-  --text-muted: #464C52;
-  --text-faint: #565C62;
-  --accent: #1F5F7A;
-  --accent-text: #1F5F7A;
+  --border: #C3D3E4;
+  --border-control: #50708F;
+  --text: #0A1F3D;
+  --text-muted: #2B4768;
+  --text-faint: #4A6482;
+  --accent: #0F4C81;
+  --accent-text: #0F4C81;
   --on-accent: #FFFFFF;
-  --success: #1E6B47;
+  --success: #17694A;
   --on-success: #FFFFFF;
   --warning: #E0A800;
-  --on-warning: #1B1F22;
+  --on-warning: #0A1F3D;
   --danger: #A8281D;
   --danger-text: #A8281D;
   --on-danger: #FFFFFF;
-  --focus: #1F5F7A;
+  --focus: #0F4C81;
   --focus-inner: #FFFFFF;
-  --scrim: rgba(13, 19, 23, 0.5);
+  --scrim: rgba(10, 31, 61, 0.5);
+
+  /* Whiteprint. */
+  --line: #12335F;
+  --grid-minor: rgba(15, 76, 129, 0.07);
+  --grid-major: rgba(15, 76, 129, 0.16);
+  --hatch: #5C7FA3;
+  --stamp: #B3261E;
+  --div-pcm: #0B6E8F;
+  --div-pjm: #3A4FB8;
+  --div-pa: #1B7A4A;
+  --div-ppd: #8F5A00;
+  --div-pdd: #A3306B;
+  --div-ce: #B5471F;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-scheme="light"]) {
-    --bg: #0D1317;
-    --surface: #141C22;
-    --surface-raised: #1B252C;
-    --border: #2A3640;
-    --border-control: #7F8E9A;
-    --text: #E8EDF0;
-    --text-muted: #B2BDC6;
-    --text-faint: #96A3AE;
-    --accent: #6FB6D4;
-    --accent-text: #7EC2DF;
-    --on-accent: #08161D;
-    --success: #4DB884;
-    --on-success: #052013;
-    --warning: #E7B416;
+    --bg: #0A1F3D;
+    --surface: #0F2B52;
+    --surface-raised: #12335F;
+    --border: #2A5384;
+    --border-control: #7FA9D4;
+    --text: #EAF4FF;
+    --text-muted: #BCD8F0;
+    --text-faint: #93B7D8;
+    --accent: #7FD6F0;
+    --accent-text: #8FDDF4;
+    --on-accent: #06203A;
+    --success: #5FD3A0;
+    --on-success: #04251A;
+    --warning: #F0C040;
     --on-warning: #1B1F22;
     --danger: #C0392E;
-    --danger-text: #FF9A90;
+    --danger-text: #FFA39A;
     --on-danger: #FFFFFF;
-    --focus: #8CCBE6;
-    --focus-inner: #0D1317;
-    --scrim: rgba(0, 0, 0, 0.62);
+    --focus: #A8E4F7;
+    --focus-inner: #0A1F3D;
+    --scrim: rgba(2, 10, 24, 0.66);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.55);
     --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+
+    /* Blueprint: white and pale-cyan line work on navy. */
+    --line: #D6E9FA;
+    --grid-minor: rgba(150, 200, 245, 0.10);
+    --grid-major: rgba(150, 200, 245, 0.22);
+    --hatch: #8DB8DE;
+    --stamp: #FF8F85;
+    --div-pcm: #7FD6F0;
+    --div-pjm: #A5B8FF;
+    --div-pa: #8FE3B4;
+    --div-ppd: #FFD27A;
+    --div-pdd: #F5A8CB;
+    --div-ce: #FFA582;
   }
 }
 
@@ -66,28 +94,41 @@
 
 :root[data-scheme="dark"] {
   color-scheme: dark;
-  --bg: #0D1317;
-  --surface: #141C22;
-  --surface-raised: #1B252C;
-  --border: #2A3640;
-  --border-control: #7F8E9A;
-  --text: #E8EDF0;
-  --text-muted: #B2BDC6;
-  --text-faint: #96A3AE;
-  --accent: #6FB6D4;
-  --accent-text: #7EC2DF;
-  --on-accent: #08161D;
-  --success: #4DB884;
-  --on-success: #052013;
-  --warning: #E7B416;
+  --bg: #0A1F3D;
+  --surface: #0F2B52;
+  --surface-raised: #12335F;
+  --border: #2A5384;
+  --border-control: #7FA9D4;
+  --text: #EAF4FF;
+  --text-muted: #BCD8F0;
+  --text-faint: #93B7D8;
+  --accent: #7FD6F0;
+  --accent-text: #8FDDF4;
+  --on-accent: #06203A;
+  --success: #5FD3A0;
+  --on-success: #04251A;
+  --warning: #F0C040;
   --on-warning: #1B1F22;
   --danger: #C0392E;
-  --danger-text: #FF9A90;
+  --danger-text: #FFA39A;
   --on-danger: #FFFFFF;
-  --focus: #8CCBE6;
-  --focus-inner: #0D1317;
-  --scrim: rgba(0, 0, 0, 0.62);
+  --focus: #A8E4F7;
+  --focus-inner: #0A1F3D;
+  --scrim: rgba(2, 10, 24, 0.66);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.55);
   --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+
+  /* Blueprint: white and pale-cyan line work on navy. */
+  --line: #D6E9FA;
+  --grid-minor: rgba(150, 200, 245, 0.10);
+  --grid-major: rgba(150, 200, 245, 0.22);
+  --hatch: #8DB8DE;
+  --stamp: #FF8F85;
+  --div-pcm: #7FD6F0;
+  --div-pjm: #A5B8FF;
+  --div-pa: #8FE3B4;
+  --div-ppd: #FFD27A;
+  --div-pdd: #F5A8CB;
+  --div-ce: #FFA582;
 }

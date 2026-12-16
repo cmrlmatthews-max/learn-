@@ -607,12 +607,13 @@ export function jsonToContent(obj, division) {
   }
   const out = normalizeContent(isArr ? [] : obj.topics, rawCards, division, isArr ? [] : obj.quiz);
   let extras = null;
-  if (!isArr && (obj.progress || obj.quizProgress || obj.exam || obj.days)) {
+  if (!isArr && (obj.progress || obj.quizProgress || obj.exam || obj.days || obj.counts)) {
     extras = {
       progress: sanitizeProgress(obj.progress),
       quizProgress: sanitizeQuizProgress(obj.quizProgress),
       exam: obj.exam ? sanitizeExam(obj.exam) : null,
-      days: Array.isArray(obj.days) ? obj.days.filter(isDateStr) : []
+      days: Array.isArray(obj.days) ? obj.days.filter(isDateStr) : [],
+      counts: sanitizeCounts(obj.counts)
     };
   }
   return finish('json', { topics: out.topics, cards: out.cards, quiz: out.quiz, errors: out.errors, extras }, division);
@@ -633,6 +634,173 @@ export function buildExport(info) {
     progress: info.progress,
     quizProgress: info.quizProgress || {},
     exam: info.exam,
-    days: info.days
+    days: info.days,
+    counts: info.counts || {}
   };
+}
+
+
+/* ---------- Daily review counts ---------- */
+
+/*
+  counts: { "YYYY-MM-DD": number of reviews that day } for one division.
+  Older saves only have the study-days list (days.<division>). migrateCounts() gives those days a
+  count of 1, so the heatmap shows them as light days and nothing saved before is lost.
+*/
+export const COUNT_KEEP_DAYS = 400;
+
+export function sanitizeCounts(c) {
+  const out = {};
+  if (!c || typeof c !== 'object' || Array.isArray(c)) return out;
+  for (const d of Object.keys(c)) {
+    const n = Number(c[d]);
+    if (isDateStr(d) && Number.isInteger(n) && n > 0) out[d] = n;
+  }
+  return trimCounts(out);
+}
+
+function trimCounts(c) {
+  const keys = Object.keys(c).sort();
+  if (keys.length <= COUNT_KEEP_DAYS) return c;
+  const out = {};
+  for (const k of keys.slice(-COUNT_KEEP_DAYS)) out[k] = c[k];
+  return out;
+}
+
+/* Fill in days that have no count with 1. A day that has a count keeps it. */
+export function migrateCounts(counts, days) {
+  const out = sanitizeCounts(counts);
+  for (const d of days || []) if (isDateStr(d) && !out[d]) out[d] = 1;
+  return trimCounts(out);
+}
+
+/* Add n reviews to a day. Returns a new object. */
+export function bumpCount(counts, day, n) {
+  const out = Object.assign({}, counts || {});
+  out[day] = (out[day] || 0) + (n === undefined ? 1 : n);
+  return trimCounts(out);
+}
+
+/* Keep the larger count for each day. */
+export function mergeCounts(a, b) {
+  const out = Object.assign({}, sanitizeCounts(a));
+  const y = sanitizeCounts(b);
+  for (const d of Object.keys(y)) out[d] = Math.max(out[d] || 0, y[d]);
+  return trimCounts(out);
+}
+
+/* Add several divisions together (for the all-divisions heatmap). */
+export function sumCounts(list) {
+  const out = {};
+  for (const c of list) for (const d of Object.keys(c || {})) out[d] = (out[d] || 0) + (c[d] || 0);
+  return out;
+}
+
+/* 0 = Sunday. */
+export function weekday(s) {
+  const [y, m, d] = s.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+}
+
+/*
+  Level 0 to 4 for a count. 0 is no reviews. The rest split 1..max into four even steps,
+  so the busiest day is always level 4 and any single review is at least level 1.
+*/
+export function heatLevel(n, max) {
+  if (!n || n <= 0 || !max || max <= 0) return 0;
+  return Math.max(1, Math.min(4, Math.ceil((n / max) * 4)));
+}
+
+/*
+  Heatmap grid: `weeks` columns (oldest first), 7 rows each (Sunday first). The last column holds today.
+  Days after today are marked future. Each cell: { date, n, level, future }.
+  Also returns max, total, and month labels ({ col, label } where a month begins in that column).
+*/
+export function heatmapGrid(counts, today, weeks) {
+  const w = weeks || 26;
+  const c = counts || {};
+  const lastSunday = addDays(today, -weekday(today));
+  const first = addDays(lastSunday, -7 * (w - 1));
+  const cols = [];
+  let max = 0;
+  let total = 0;
+  for (let i = 0; i < w; i++) {
+    const col = [];
+    for (let r = 0; r < 7; r++) {
+      const date = addDays(first, i * 7 + r);
+      const future = date > today;
+      const n = future ? 0 : (c[date] || 0);
+      if (n > max) max = n;
+      total += n;
+      col.push({ date, n, level: 0, future });
+    }
+    cols.push(col);
+  }
+  for (const col of cols) for (const cell of col) cell.level = heatLevel(cell.n, max);
+  const months = [];
+  let prev = '';
+  cols.forEach((col, i) => {
+    const m = col[0].date.slice(0, 7);
+    if (m !== prev) { months.push({ col: i, month: Number(m.slice(5)) }); prev = m; }
+  });
+  return { weeks: cols, max, total, months };
+}
+
+/*
+  Mastery per topic. cardShare is the share of the topic's cards in box 4 or 5.
+  quizAccuracy is correct answers over answers for the topic's questions (null with no answers).
+  Topics with no cards and no questions are left out.
+*/
+export function topicMastery(topics, cards, progress, quiz, quizProgress) {
+  const rows = [];
+  const byId = {};
+  const slot = (id) => byId[id] || (byId[id] = { cards: 0, strong: 0, seen: 0, questions: 0, answered: 0, correct: 0 });
+  for (const c of cards) {
+    const t = slot(c.topic);
+    t.cards += 1;
+    const rec = (progress || {})[c.id];
+    if (rec && rec.n) t.seen += 1;
+    if (rec && rec.box >= 4) t.strong += 1;
+  }
+  for (const q of quiz || []) {
+    const t = slot(q.topic);
+    t.questions += 1;
+    const rec = (quizProgress || {})[q.id];
+    if (rec && rec.n) { t.answered += rec.n; t.correct += rec.c || 0; }
+  }
+  const names = {};
+  for (const t of topics) names[t.id] = t.name;
+  for (const id of Object.keys(byId)) {
+    const t = byId[id];
+    rows.push({
+      id,
+      name: names[id] || id,
+      cards: t.cards,
+      strong: t.strong,
+      seen: t.seen,
+      questions: t.questions,
+      answered: t.answered,
+      cardShare: t.cards ? t.strong / t.cards : null,
+      quizAccuracy: t.answered ? t.correct / t.answered : null
+    });
+  }
+  const order = {};
+  topics.forEach((t, i) => { order[t.id] = i; });
+  rows.sort((a, b) => (order[a.id] === undefined ? 1e9 : order[a.id]) - (order[b.id] === undefined ? 1e9 : order[b.id]) || a.name.localeCompare(b.name));
+  return rows;
+}
+
+/*
+  Level for the cube face, 0 to 100: how far up the five boxes the division's cards have climbed.
+  A card in box b counts b/5 (a card never seen counts 0), so the level rises with every review and
+  reaches 100 only when every card is mastered.
+*/
+export function levelPct(cards, progress) {
+  if (!cards.length) return 0;
+  let sum = 0;
+  for (const c of cards) {
+    const rec = (progress || {})[c.id];
+    if (rec && rec.box >= 1 && rec.box <= BOXES) sum += rec.box / BOXES;
+  }
+  return Math.round((sum / cards.length) * 100);
 }

@@ -6,8 +6,10 @@ Served at `/learn-/are/`. Module id: `are`. Built for iPhone, iPad, and Mac Safa
 ## Files
 
 - `index.html`: the page. Loads `/shared-ui/` tokens, base, shell, then `css/theme.css` and `css/app.css`.
-- `css/theme.css`: module colors (light and dark). Check it with `node /shared-ui/check/contrast.mjs /shared-ui/tokens.css are/css/theme.css`.
+- `css/theme.css`: module colors. Dark is the blueprint (navy ground, white and pale-cyan lines). Light is a whiteprint (white ground, navy lines). Each division has a line color (`--div-pcm` and so on). Check it with `node /shared-ui/check/contrast.mjs /shared-ui/tokens.css are/css/theme.css`.
 - `js/app.js`: the cube faces, the division panel, and the five tabs.
+- `js/drawings.js`: the six line drawings on the faces (inline SVG, original, one per division).
+- `js/viz.js`: the PASSED stamp, the study calendar heatmap, and the mastery bars.
 - `js/cube.js`: drag, momentum, snap to a face. `js/cube-math.mjs`: rotation math.
 - `js/logic.mjs`: pure logic (Leitner, weak topics, CSV and JSON import, merge, export, exam countdown).
 - `data/pcm.json`, `pjm.json`, `pa.json`, `ppd.json`, `pdd.json`, `ce.json`: one file per division.
@@ -55,6 +57,7 @@ Uses `SharedUI.store('are.')`. Keys (all prefixed `are.`):
 - `progress`: card id to `{ box, due, n, m, last }`. Global.
 - `quiz`: question id to `{ n, c, last }`. Global.
 - `cards.<division>`: imported `{ topics, cards, quiz }`.
+- `counts.<division>`: reviews per day, `{ "YYYY-MM-DD": n }` (card grades and practice answers). Saves from before this key existed have only `days.<division>`; those days load as a count of 1. Kept for the last 400 days.
 - `days.<division>`: study days. `exam.<division>`: `{ date, status, passedDate, notes }`.
 - `face`: the last face shown.
 
@@ -80,3 +83,12 @@ A file made by Export also holds `progress`, `quizProgress`, `exam`, and `days`.
 **Export** saves `are-<division>-YYYY-MM-DD.json`: the merged topics, cards, and questions, plus progress for them, the exam record, and study days.
 
 "Remove imported cards" and "Reset progress" sit beside Export. Both ask first.
+
+## Blueprint look
+
+- Cube faces are blueprint sheets: grid, frame, a ruler of tenths, a title block with the CMRLM mark, and one line drawing per division (PcM agreement sheet, PjM Gantt, PA site plan, PPD floor plan, PDD wall section, CE hard hat and punch list).
+- The level on a face fills from the bottom and a tag shows the percent (for example "▽ 42%"). The level is how far the division's cards have climbed the five boxes: a card in box b counts b/5, so it reaches 100% only when every card is mastered. The face line still says how many are mastered.
+- When a division's status is Passed, a rotated rubber stamp (PASSED, the abbreviation, the passed date, CMRLM) shows on the face and in the panel header. It animates once when the status changes to Passed. The ink texture is the `#ink` filter in `index.html`.
+- Study log: the cube screen shows a calendar heatmap for all divisions (26 weeks, one square a day, darker means more reviews). The Progress tab shows the same for one division, then mastery bars per topic (cards in box 4 or 5, and quiz accuracy). Tap a square to read its day.
+- Export and Import carry `counts`. Old exports without it still import.
+- Fonts: IBM Plex Mono and Barlow Condensed from Google Fonts, with system fallbacks. Text sizes use rem, so Dynamic Type scales them. Motion stops when the system asks for reduced motion.

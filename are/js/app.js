@@ -5,6 +5,8 @@
 */
 import * as L from './logic.mjs';
 import { createCube } from './cube.js';
+import { drawingEl } from './drawings.js';
+import { stampEl, heatmapEl, masteryEl } from './viz.js';
 
 const UI = window.SharedUI || null;
 
@@ -132,11 +134,14 @@ async function loadDivision(d) {
   }
   const imp = store.get('cards.' + d.id, null);
   const n2 = imp ? L.normalizeContent(imp.topics, imp.cards, d.id, imp.quiz) : blank;
+  const days = Array.isArray(store.get('days.' + d.id, [])) ? store.get('days.' + d.id, []).filter(L.isDateStr) : [];
   const r = {
     id: d.id,
     file,
     imported: { topics: n2.topics, cards: n2.cards, quiz: n2.quiz },
-    days: Array.isArray(store.get('days.' + d.id, [])) ? store.get('days.' + d.id, []).filter(L.isDateStr) : [],
+    days,
+    // Daily review counts. Saves from before this existed only have days, so those days count as 1.
+    counts: L.migrateCounts(store.get('counts.' + d.id, {}), days),
     exam: L.sanitizeExam(store.get('exam.' + d.id, {}))
   };
   remerge(r);
@@ -163,48 +168,91 @@ const faceEls = [];
 function buildFaces() {
   const cubeEl = $('cube');
   DIVISIONS.forEach((d, i) => {
-    const track = svgEl('circle', { class: 'ring-track', cx: 50, cy: 50, r: 44 });
-    const fill = svgEl('circle', { class: 'ring-fill', cx: 50, cy: 50, r: 44 });
-    const circ = 2 * Math.PI * 44;
-    fill.setAttribute('stroke-dasharray', circ.toFixed(2));
-    fill.setAttribute('stroke-dashoffset', circ.toFixed(2));
-    const svg = svgEl('svg', { viewBox: '0 0 100 100', 'aria-hidden': 'true', focusable: 'false' });
-    svg.append(track, fill);
     const face = h('article', { class: 'face', 'data-face': i, 'data-div': d.id },
-      h('div', { class: 'face-top' },
-        h('span', { class: 'face-index', 'aria-hidden': 'true', text: pad2(i + 1) + ' / 06' }),
-        h('span', { class: 'chip', 'data-status': 'none' })),
-      h('div', { class: 'face-mid', 'aria-hidden': 'true' },
-        h('div', { class: 'ring' }, svg, h('div', { class: 'ring-abbr' }, d.abbr, h('small', { text: '' })))),
-      h('div', { class: 'face-bot' },
-        h('p', { class: 'face-name', text: d.name }),
-        h('p', { class: 'face-line' })),
+      h('div', { class: 'sheet' },
+        h('div', { class: 'level', 'aria-hidden': 'true', style: '--lvl:0' }, h('span', { class: 'level-tag' }, h('i', { text: '\u25BD' }), ' ', h('span', { class: 'lvl-n', text: '0%' }))),
+        h('div', { class: 'face-top' },
+          h('span', { class: 'face-index', 'aria-hidden': 'true', text: 'A-' + pad2(i + 1) }),
+          h('span', { class: 'chip', 'data-status': 'none' })),
+        h('div', { class: 'face-head', 'aria-hidden': 'true' },
+          h('span', { class: 'face-abbr', text: d.abbr }),
+          h('span', { class: 'face-cap' }, 'ARE 5.0 \u00B7 ', h('b', { text: 'SHEET ' + (i + 1) + '/6' }))),
+        h('div', { class: 'dwg-wrap', 'aria-hidden': 'true' }, drawingEl(d.id)),
+        h('div', { class: 'stamp-slot', 'aria-hidden': 'true' })),
+      h('div', { class: 'titleblock' },
+        h('div', { class: 'tb-name' },
+          h('p', { class: 'face-name', text: d.name }),
+          h('p', { class: 'face-line' })),
+        h('div', { class: 'tb-mark', 'aria-hidden': 'true' }, h('b', { text: 'CMRLM' }), h('span', { text: 'A-' + pad2(i + 1) }))),
       h('button', { type: 'button', class: 'face-open', 'aria-label': 'Open ' + d.name, text: 'Open ' + d.name,
         onclick: (e) => { if (e.detail === 0) openDivision(d.id, 'cards', { write: true }); } }));
     faceEls.push(face);
     cubeEl.appendChild(face);
+    void face.offsetWidth; // commit the empty level so the first fill animates
   });
 }
+
+const shownStatus = {};   // division id -> the status last drawn, to animate the stamp on a change to Passed
+
+function syncStamps(id, status, animate) {
+  const d = BY_ID[id];
+  const slot = faceEls[d.index].querySelector('.stamp-slot');
+  const passed = status === 'passed';
+  const date = rec(id).exam.passedDate;
+  const had = shownStatus[id] === 'passed';
+  const key = passed ? date : '';
+  const fresh = passed && animate && !had;
+  const pslot = $('panel-stamp');
+  const forPanel = state.div === id && pslot;
+  if (!passed) {
+    slot.textContent = '';
+    slot.removeAttribute('data-key');
+    if (forPanel) pslot.textContent = '';
+  } else {
+    if (slot.getAttribute('data-key') !== key || fresh) {
+      slot.textContent = '';
+      const st = stampEl(d.abbr, date);
+      if (fresh) st.classList.add('is-new');
+      slot.appendChild(st);
+      slot.setAttribute('data-key', key);
+    }
+    if (forPanel) {
+      if (pslot.getAttribute('data-key') !== id + key || fresh) {
+        pslot.textContent = '';
+        const st = stampEl(d.abbr, date);
+        if (fresh) st.classList.add('is-new');
+        pslot.appendChild(st);
+        pslot.setAttribute('data-key', id + key);
+      }
+    }
+  }
+  if (!passed && forPanel) pslot.removeAttribute('data-key');
+  shownStatus[id] = status;
+}
+
+let firstFacePaint = true;
 
 function updateFace(id) {
   const d = BY_ID[id];
   const el = faceEls[d.index];
   const s = stats(id);
   const status = statusOf(id);
-  const circ = 2 * Math.PI * 44;
-  const frac = s.total ? s.mastered / s.total : 0;
-  el.querySelector('.ring-fill').setAttribute('stroke-dashoffset', (circ * (1 - frac)).toFixed(2));
-  el.querySelector('.ring-abbr small').textContent = s.total ? s.mastered + ' of ' + s.total : 'No cards';
+  const pct = L.levelPct(rec(id).merged.cards, state.progress);
+  el.querySelector('.level').style.setProperty('--lvl', String(pct));
+  el.querySelector('.lvl-n').textContent = pct + '%';
   const chip = el.querySelector('.chip');
   chip.textContent = L.statusLabel(status);
   chip.setAttribute('data-status', status);
-  const line = L.faceLine(rec(id).exam, status, today());
+  const line = L.faceLine(rec(id).exam, status, today()) || (s.total ? s.mastered + ' of ' + s.total + ' mastered' : 'No cards yet');
   el.querySelector('.face-line').textContent = line;
+  syncStamps(id, status, !firstFacePaint);
   el.setAttribute('aria-label', d.name + '. ' + L.statusLabel(status) + '. ' +
-    (s.total ? s.mastered + ' of ' + s.total + ' cards mastered.' : 'No cards yet.') + (line ? ' ' + line + '.' : ''));
+    (s.total ? pct + ' percent progress, ' + s.mastered + ' of ' + s.total + ' cards mastered.' : 'No cards yet.') + (line ? ' ' + line + '.' : ''));
+  if (state.div === id) renderPanelHead();
+  renderLogbook();
 }
 
-function updateAllFaces() { DIVISIONS.forEach((d) => updateFace(d.id)); }
+function updateAllFaces() { DIVISIONS.forEach((d) => updateFace(d.id)); firstFacePaint = false; }
 
 function setFaceA11y(facing) {
   faceEls.forEach((el, i) => {
@@ -225,6 +273,19 @@ function buildControls() {
     picker.appendChild(h('button', { type: 'button', class: 'ui-chip', 'aria-pressed': 'false', 'aria-label': d.name, text: d.abbr, onclick: () => cube.goTo(i) }));
   });
   $('open-front').addEventListener('click', () => openDivision(DIVISIONS[cube.face()].id, 'cards', { write: true }));
+}
+
+/* ---------- Study log (all divisions) ---------- */
+
+function renderLogbook() {
+  const box = $('heat-all');
+  if (!box) return;
+  const all = L.sumCounts(DIVISIONS.map((d) => (state.data[d.id] ? state.data[d.id].counts : {})));
+  const key = JSON.stringify([today(), all]);
+  if (box.getAttribute('data-key') === key) return;
+  box.setAttribute('data-key', key);
+  box.textContent = '';
+  box.appendChild(heatmapEl(all, today(), { weeks: 26, label: 'Study calendar, all divisions' }));
 }
 
 /* ---------- Toast ---------- */
@@ -262,8 +323,7 @@ function openDivision(id, tab, o) {
   state.tab = t;
   state.topic = opts.topic || (same ? state.topic : 'all');
   const d = BY_ID[id];
-  $('panel-eyebrow').textContent = 'Division ' + (d.index + 1) + ' of 6 · ' + d.abbr;
-  $('panel-title').textContent = d.name;
+  renderPanelHead();
   document.body.setAttribute('data-panel', 'open');
   renderTabs();
   renderTab();
@@ -271,6 +331,18 @@ function openDivision(id, tab, o) {
   if (cube.face() !== d.index) cube.goTo(d.index);
   if (opts.write) writeHash(false);
   writeResume();
+}
+
+function renderPanelHead() {
+  const d = BY_ID[state.div];
+  if (!d) return;
+  $('panel').setAttribute('data-div', d.id);
+  $('panel-eyebrow').textContent = 'Division ' + (d.index + 1) + ' of 6 · ' + d.abbr;
+  $('panel-title').textContent = d.name;
+  const status = statusOf(d.id);
+  const ps = $('panel-stamp');
+  if (status !== 'passed') { ps.textContent = ''; ps.removeAttribute('data-key'); }
+  else syncStamps(d.id, status, false);
 }
 
 function closePanel() { if (sheet.isOpen()) sheet.close(); else onPanelClosed(); }
@@ -373,6 +445,8 @@ function dayBump() {
   const t = today();
   const next = L.addStudyDay(r.days, t);
   if (next !== r.days) { r.days = next; save('days.' + state.div, next); }
+  r.counts = L.bumpCount(r.counts, t);
+  save('counts.' + state.div, r.counts);
 }
 
 /* ---------- Flashcards ---------- */
@@ -642,6 +716,17 @@ function renderProgress(box) {
       tile(s.quizSeen, 'Questions seen'),
       tile(s.quizAccuracy === null ? '—' : s.quizAccuracy + '%', 'Practice accuracy')));
   }
+  const r = rec();
+  box.appendChild(h('div', { class: 'heat-section' },
+    h('h3', { text: 'Study calendar' }),
+    heatmapEl(r.counts, today(), { weeks: 26, div: state.div, label: 'Study calendar, ' + BY_ID[state.div].name })));
+  const rows = L.topicMastery(r.merged.topics, r.merged.cards, state.progress, r.merged.quiz, state.qprog);
+  if (rows.length) {
+    box.appendChild(h('div', { class: 'heat-section' },
+      h('h3', { text: 'Mastery by topic' }),
+      h('p', { class: 'muted small', text: 'Cards: share in box 4 or 5. Quiz: right answers over answers.' }),
+      masteryEl(rows)));
+  }
 }
 
 /* ---------- Weak topics ---------- */
@@ -850,6 +935,8 @@ function applyImport(say) {
     save('quiz', state.qprog);
     r.days = L.mergeDays(r.days, p.extras.days);
     save('days.' + state.div, r.days);
+    r.counts = L.mergeCounts(r.counts, L.migrateCounts(p.extras.counts, p.extras.days));
+    save('counts.' + state.div, r.counts);
     const e = r.exam;
     if (p.extras.exam && !e.date && !e.status && !e.passedDate && !e.notes) { r.exam = p.extras.exam; save('exam.' + state.div, r.exam); }
   }
@@ -900,7 +987,7 @@ function exportDivision(say) {
   const out = L.buildExport({
     division: state.div, name: BY_ID[state.div].name, exportedAt: new Date().toISOString(),
     topics: r.merged.topics, cards: r.merged.cards, quiz: r.merged.quiz,
-    progress: pick(state.progress, ids), quizProgress: pick(state.qprog, qids), exam: r.exam, days: r.days
+    progress: pick(state.progress, ids), quizProgress: pick(state.qprog, qids), exam: r.exam, days: r.days, counts: r.counts
   });
   const blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
