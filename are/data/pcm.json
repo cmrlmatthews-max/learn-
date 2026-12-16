@@ -801,6 +801,300 @@
       "front": "What is the key difference between a design-led and management-led firm in the ARE context?",
       "back": "Design-led firms prioritize design quality and may accept lower profit margins to achieve it. Management-led firms prioritize efficiency, predictability, and financial performance. Both exist on the exam — neither is 'wrong.'",
       "source": "Cade study aid (pcm-pjm-study-aid.html)"
+    },
+    {
+      "id": "n001",
+      "topic": "risk-insurance",
+      "front": "What is employment practices liability insurance?",
+      "back": "Insurance to protect from wrongful termination claims.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n002",
+      "topic": "risk-insurance",
+      "front": "What is intellectual property insurance?",
+      "back": "Insurance to cover claims based on copyright or intellectual property infringement.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n003",
+      "topic": "b101-owner-s-duties",
+      "front": "The owner is responsible for…",
+      "back": "• Pre-existing site conditions\n• Paying the GC\n• Paying the owner's subs\n• Change orders\n• Hiring and firing the architect, with or without cause",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n004",
+      "topic": "risk-insurance",
+      "front": "Insurance term: aggregate limit",
+      "back": "The total coverage amount.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n005",
+      "topic": "risk-insurance",
+      "front": "Insurance term: premium",
+      "back": "The monthly or yearly bill.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n006",
+      "topic": "risk-insurance",
+      "front": "Insurance term: deductible",
+      "back": "The maximum you pay before the coverage starts to pay.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n007",
+      "topic": "risk-insurance",
+      "front": "Insurance term: claim",
+      "back": "You think you had a covered event, and you demand payment from the insurance company.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n008",
+      "topic": "risk-insurance",
+      "front": "What does tail insurance cover?",
+      "back": "The architect's projects after the architect retires.\n• Liability insurance for projects still within the statutes of limitations and repose\n• Much cheaper than coverage while practicing; the risks are more defined",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n009",
+      "topic": "ncarb-rules",
+      "front": "How do you file an ethics complaint against an architect (AIA member)?",
+      "back": "• File the complaint through the AIA National Ethics Council\n• An advisory board and chair are chosen\n• Pre-hearing, hearing: start, claim, defense, end, judgment\n• Confidential process, no counterclaims\n• No fines, but the Council can admonish or suspend",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n010",
+      "topic": "ncarb-rules",
+      "front": "Who files the most ethics complaints?",
+      "back": "• Other architects\n• Homeowners and condo associations",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n011",
+      "topic": "pcm-fees",
+      "front": "What is a retainer?",
+      "back": "Regular services for a fixed fee. More efficient than hourly over the long term.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n012",
+      "topic": "agency",
+      "front": "Is the architect an agent of the owner?",
+      "back": "No, unless the owner makes a formal contract that assigns this responsibility to the architect.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n013",
+      "topic": "aia-contracts",
+      "front": "Who contracts under the architect versus under the owner?",
+      "back": "Owner: zoning, traffic, site, geotech, surveyor, civil (for improvements to the land with the new building).\nArchitect: MEP, lighting, civil (for site improvements), cost estimator, code consultant, landscape architect or engineer.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n014",
+      "topic": "a201-ca",
+      "front": "The GC is responsible for…",
+      "back": "• \"Perfection\" in construction\n• Nothing outside the contract\n• Paying and coordinating subcontractors\n• Giving the owner the operation manuals\n• Some design of specific systems (delegated design), e.g. curtain wall details, concrete formwork, steel fabricator shop drawings",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n015",
+      "topic": "standard-of-care",
+      "front": "The architect is responsible for…",
+      "back": "• Designing to the owner's budget and schedule (the architect does not guarantee cost or schedule)\n• The instruments of service\n• The standard of care, and protecting public health, safety, and welfare\n• Coordination and administration of the project team and processes\n• Enforcement of contract terms (as able)\n• Adherence to applicable codes\nNOT: means and methods, existing site conditions, job-site safety, or anything outside the contract (additional services)",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n016",
+      "topic": "pcm-business-ops",
+      "front": "What does the Fair Labor Standards Act regulate?",
+      "back": "Minimum wage, overtime pay, and child labor.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n017",
+      "topic": "pcm-business-ops",
+      "front": "What does the Davis-Bacon Act require?",
+      "back": "Contractors on federal construction projects must pay workers no less than the locally prevailing wages.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n018",
+      "topic": "risk-insurance",
+      "front": "What does general liability insurance cover?",
+      "back": "Your notes: the physical property of the firm, usually with a limit on total claims; a landlord can require it.\nCheck: general liability covers claims by third parties for bodily injury and property damage (for example, a visitor hurt at the office). The firm's own property is covered by property insurance.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n019",
+      "topic": "risk-insurance",
+      "front": "What does professional liability insurance cover?",
+      "back": "Errors and omissions: the cost of the architect's mistakes, plus disciplinary, regulatory, and administrative expenses.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n020",
+      "topic": "risk-management",
+      "front": "What is a mechanic's lien?",
+      "back": "A claim placed against the owner's property because of unpaid debts.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n021",
+      "topic": "pcm-business-ops",
+      "front": "What does OSHA do?",
+      "back": "The Occupational Safety and Health Administration enforces workplace safety: construction falls, exposure to dangerous solvents, dangerous power tools, and PPE requirements.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n022",
+      "topic": "pcm-finances",
+      "front": "Common types of small business taxes",
+      "back": "• Federal and state income tax\n• Self-employment tax\n• Personal property taxes",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n023",
+      "topic": "pcm-business-ops",
+      "front": "What is a post-occupancy evaluation?",
+      "back": "A survey of how well a building performs, usually given at least a year after occupancy.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n024",
+      "topic": "risk-insurance",
+      "front": "What does contractual liability insurance cover?",
+      "back": "It covers you when something goes wrong and the contract you signed makes you responsible for it. It is usually part of general liability insurance.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n025",
+      "topic": "risk-insurance",
+      "front": "What is subrogation?",
+      "back": "The insurance company takes the place of the insured party in order to sue another party.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n026",
+      "topic": "pcm-finances",
+      "front": "Utilization rate: formula",
+      "back": "Direct salary expense ÷ base salary. Also called the billable or chargeable rate.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n027",
+      "topic": "pcm-finances",
+      "front": "Revenue factor: formula",
+      "back": "Utilization rate × direct salary expense ratio.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n028",
+      "topic": "pcm-fees",
+      "front": "Four fee pricing methods",
+      "back": "• Value pricing: based on quality\n• Effort pricing: based on time spent (the ARE's assumption)\n• Percent-of-cost pricing: a percentage of total construction cost\n• Fixed fee: a fixed cost, usually from triangulating the other three",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n029",
+      "topic": "risk-management",
+      "front": "Risky contract language to avoid",
+      "back": "• Warranty\n• Guarantee\n• Indemnify / indemnification\n• \"Highest\" standard of care\n• As required / as necessary\n• Hold harmless\n• Anything that passes liability to the architect",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n030",
+      "topic": "aia-contracts",
+      "front": "AIA A701 is the…",
+      "back": "Instructions to Bidders",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n031",
+      "topic": "aia-contracts",
+      "front": "AIA C401 is the…",
+      "back": "Architect–Consultant Agreement",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n032",
+      "topic": "aia-contracts",
+      "front": "AIA A305 is the…",
+      "back": "Contractor's Qualification Statement",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n033",
+      "topic": "aia-contracts",
+      "front": "AIA G701 is the…",
+      "back": "Change Order",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n034",
+      "topic": "aia-contracts",
+      "front": "AIA G702 is the…",
+      "back": "Application and Certificate for Payment",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n035",
+      "topic": "aia-contracts",
+      "front": "AIA G704 is the…",
+      "back": "Certificate of Substantial Completion",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n036",
+      "topic": "pcm-finances",
+      "front": "Net profit",
+      "back": "Profit before tax and distributions to firm owners, but after paying wages.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n037",
+      "topic": "pcm-finances",
+      "front": "Net billing",
+      "back": "Billing that covers only the fees for the architect's labor.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n038",
+      "topic": "pcm-finances",
+      "front": "Profit ratio (profit ÷ net operating revenue)",
+      "back": "Profit ÷ net operating revenue. It shows the health of the business. (Your notes called it the \"profit earnings ratio.\")",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n039",
+      "topic": "pcm-business-ops",
+      "front": "Prospect vs. suspect",
+      "back": "Prospect: a potential project with more than a 50% chance to win.\nSuspect: less than a 50% chance.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n040",
+      "topic": "b101-claims",
+      "front": "Damages in litigation: consequential, liquidated, direct",
+      "back": "• Consequential: lost owner profit from project delays (planned potential profit)\n• Liquidated: a per-day penalty for late completion, agreed at the start\n• Direct: the actual cost to fix unacceptable work\nCheck: AIA B101 has a mutual waiver of consequential damages. Your notes said direct damages are capped at the architect's fee; that cap exists only if the contract has a limitation-of-liability clause.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n041",
+      "topic": "pcm-finances",
+      "front": "Current earnings",
+      "back": "Profit left after taxes and expenses come out of income.",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
+    },
+    {
+      "id": "n042",
+      "topic": "pcm-finances",
+      "front": "Base salary vs. direct salary vs. indirect salary",
+      "back": "• Base salary: total annual compensation\n• Direct salary: salary from billable hours\n• Indirect salary: salary from non-billable hours",
+      "source": "Cade PcM notes (ARE - Flash Cards - PcM.docx)"
     }
   ],
   "quiz": [
