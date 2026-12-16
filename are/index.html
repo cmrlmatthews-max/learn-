@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>ARE Cube</title>
   <meta name="description" content="Study the six ARE 5.0 divisions on a turning cube. Flashcards, progress, weak topics, and exam dates.">
-  <meta name="theme-color" content="#F1F0EC" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0D1317" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F7FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0A1F3D" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="ARE Cube">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <!-- Blueprint lettering. The page falls back to system fonts if these do not load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
   <!-- Shared tokens, base rules, and components, then the module theme, then the module styles. -->
   <link rel="stylesheet" href="/shared-ui/tokens.css">
   <link rel="stylesheet" href="/shared-ui/base.css">
@@ -20,10 +24,25 @@
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+  <!-- Shared SVG parts: hatch patterns for the drawings and the ink texture for the PASSED stamp. -->
+  <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="hbrick" width="8" height="5" patternUnits="userSpaceOnUse"><path class="hp" d="M0 0H8M0 2.5H8M4 0V2.5M0 2.5V5M8 2.5V5"/></pattern>
+      <pattern id="hins" width="6" height="6" patternUnits="userSpaceOnUse"><path class="hp" d="M0 3Q1.5 0 3 3T6 3"/></pattern>
+      <pattern id="hconc" width="6" height="6" patternUnits="userSpaceOnUse"><path class="hp" d="M0 6L6 0"/><circle class="hp-dot" cx="1.5" cy="1.5" r=".5"/><circle class="hp-dot" cx="4.5" cy="4.5" r=".5"/></pattern>
+      <filter id="ink" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"/>
+        <feDisplacementMap in="SourceGraphic" in2="warp" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+        <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="9" result="grain"/>
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -10 0 0 0 6.9" result="speck"/>
+        <feComposite in="rough" in2="speck" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
   <header class="ui-header">
     <div id="hub-slot"></div>
     <h1 class="ui-header__title">ARE Cube</h1>
-    <p class="mark" aria-hidden="true">CMRLM</p>
+    <p class="mark" aria-hidden="true"><span>CMRLM</span><span>ARE 5.0</span></p>
   </header>
 
   <main id="main">
@@ -48,6 +67,11 @@
       <div class="picker" id="picker" role="group" aria-label="Go to a division"></div>
       <button type="button" class="ui-btn ui-btn--primary open-front" id="open-front">Open</button>
     </div>
+
+    <section class="logbook" aria-labelledby="logbook-h">
+      <div class="tb-head"><h2 id="logbook-h">Study log</h2><span class="tb-tag" aria-hidden="true">ALL DIVISIONS · 26 WEEKS</span></div>
+      <div id="heat-all"></div>
+    </section>
   </main>
 
   <!-- Division panel: a bottom sheet on phones, a side panel on wide screens. -->
@@ -59,6 +83,7 @@
             <p class="eyebrow" id="panel-eyebrow"></p>
             <h2 id="panel-title" tabindex="-1"></h2>
           </div>
+          <div class="panel-stamp" id="panel-stamp" aria-hidden="true"></div>
           <button type="button" class="ui-btn ui-btn--quiet" id="panel-close" aria-label="Close division">
             <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
           </button>
